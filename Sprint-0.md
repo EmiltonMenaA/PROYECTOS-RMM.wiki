@@ -3,7 +3,7 @@
 ## 📌 Información General
 **Proyecto:** Proyecto Integrador 2  
 **Sprint:** 0 – Definición del Producto  
-**Objetivo del Sprint:** Definir el producto. No se esperan avances de desarrollo.
+**Objetivo del Sprint:** Definir el producto. 
 
 ---
 
