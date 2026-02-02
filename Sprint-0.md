@@ -1,6 +1,6 @@
 # Sprint 0 – Definición del Producto
 
-## 📌 Información General
+## Información General
 **Proyecto:** Proyecto Integrador 2  
 **Sprint:** 0 – Definición del Producto  
 **Objetivo del Sprint:** Definir el producto. 
@@ -19,7 +19,7 @@
 
 ---
 
-## 🤝 Acuerdos con el Cliente
+##  Acuerdos con el Cliente
 - Alcance inicial del proyecto
 - Responsabilidades del equipo
 - Responsabilidades del cliente
@@ -28,7 +28,7 @@
 
 ---
 
-# 🧩 Definición del Producto
+#  Definición del Producto
 
 ## 1. Generalidades del Proyecto
 
@@ -118,7 +118,7 @@ Para cada historia de usuario:
 
 ---
 
-# 🏗️ Diseño de la Arquitectura
+#  Diseño de la Arquitectura
 
 ### 4.1 Alcance del MVP
 - Alcance del MVP frente a la solución completa
@@ -161,7 +161,7 @@ Para cada historia de usuario:
 
 ---
 
-# 🎨 Diseño de Interfaces
+#  Diseño de Interfaces
 
 ### 5.1 Prototipo
 - Enlace al prototipo interactivo
