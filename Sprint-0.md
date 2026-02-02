@@ -1,25 +1,29 @@
 # Sprint 0 – Definición del Producto
 
-## Información General
+## **Información General**
+
 **Proyecto:** Proyecto Integrador 2  
 **Sprint:** 0 – Definición del Producto  
 **Objetivo del Sprint:** Definir el producto. 
 
 ---
 
-### Evidencias de las Ceremonias
+### **Evidencias de las Ceremonias**
+
 - Planeación del Sprint
 - Reuniones con el cliente
-- Retrospectivas (si aplica)
+- Retrospectivas 
 
-**Evidencias:**
+
+****Evidencias:****
+
 - Grabaciones
 - Fotos
 - Actas de reunión
 
 ---
 
-##  Acuerdos con el Cliente
+##  **Acuerdos con el Cliente**
 - Alcance inicial del proyecto
 - Responsabilidades del equipo
 - Responsabilidades del cliente
@@ -28,25 +32,28 @@
 
 ---
 
-#  Definición del Producto
+#  **Definición del Producto**
 
-## 1. Generalidades del Proyecto
+## **1. Generalidades del Proyecto**
 
 ### 1.1 Descripción del Problema y la Solución Software
+
 - Descripción del problema identificado  
 - Justificación del problema (contexto)
 - Descripción general del software propuesto
 
 ---
 
-### 1.2 Personas y Roles del Proyecto
+### **1.2 Personas y Roles del Proyecto**
+
 | Nombre | Correo Institucional | Rol | Foto |
 |------|---------------------|-----|------|
 |      |                     |     |      |
 
 ---
 
-### 1.3 Público Objetivo y Contexto
+### **1.3 Público Objetivo y Contexto**
+
 - Tipos de usuarios del sistema
 - Características principales
 - Sistemas de software que interactúan
@@ -57,22 +64,25 @@ _(Agregar imagen o enlace)_
 
 ---
 
-### 1.4 Descripción del Proceso de Interacción
+###** 1.4 Descripción del Proceso de Interacción**
+
 - Flujo de interacción por cada tipo de usuario
 - Descripción textual o diagrama de flujo
 
 ---
 
-### 1.5 Glosario de Términos
+### **1.5 Glosario de Términos**
+
 | Término | Definición |
 |-------|------------|
 |       |            |
 
 ---
 
-## 2. Determinación de Necesidades
+## **2. Determinación de Necesidades**
 
 ### 2.1 Requisitos Funcionales
+
 - Técnicas de elicitación utilizadas
 - Participantes
 - Fecha de realización
@@ -103,6 +113,7 @@ _(Agregar imagen o enlace)_
 ---
 
 ### 3.2 Backlog del Producto
+
 - Enlace al backlog en la herramienta de gestión
 - Total de historias de usuario: mínimo 20
 - Total de épicas: mínimo 3
@@ -110,6 +121,7 @@ _(Agregar imagen o enlace)_
 ---
 
 ### 3.3 Sprint 1 – Planning
+
 Para cada historia de usuario:
 - Lista de tareas
 - Criterios de aceptación
@@ -138,6 +150,7 @@ Para cada historia de usuario:
 ---
 
 ### 4.3 Modelado del Dominio
+
 - Entidades principales
 - Descripción de cada entidad
 
@@ -156,6 +169,7 @@ Para cada historia de usuario:
 ---
 
 ### 4.5 Diagrama de Componentes del Sistema
+
 - Diagrama arquitectónico
 - Justificación del diseño propuesto
 
@@ -164,12 +178,14 @@ Para cada historia de usuario:
 #  Diseño de Interfaces
 
 ### 5.1 Prototipo
+
 - Enlace al prototipo interactivo
 - Herramienta utilizada
 
 ---
 
 ### 5.2 Prueba de Prototipo
+
 - Casos de prueba iniciales
 - Resultados de aceptación del usuario
 - Observaciones
