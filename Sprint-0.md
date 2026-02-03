@@ -44,7 +44,6 @@
 
 ---
 
-### **1.2 Personas y Roles del Proyecto**
 ### 1.2 Personas y Roles del Proyecto
 
 | Nombre | Correo Institucional | Rol | Foto |
