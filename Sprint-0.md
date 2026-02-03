@@ -44,11 +44,17 @@
 
 ---
 
-### **1.2 Personas y Roles del Proyecto**
+###****1.2 Personas y Roles del Proyecto****
 
 | Nombre | Correo Institucional | Rol | Foto |
 |------|---------------------|-----|------|
-|      |                     |     |      |
+|  Emilton Mena Acevedo      | Emenaa1@eafit.edu.co            |Frontend developer, Backend developer, Analista/Scrum master, Tester/QA |   
+<img width="66" height="95" alt="image" src="https://github.com/user-attachments/assets/dd18a01e-5a7f-4ccc-b3a8-a582e086c99f" />
+   |
+| Mariana Hincapie Henao     | mhincapieh@eafit.edu.co         | Frontend developer, Tester/QA – Pruebas   |  |
+| Geronimo Montes Acebedo    | gmontesa@eafit.edu.co           | Frontend developer, Backend developer, UX | 
+<img width="270" height="237" alt="image" src="https://github.com/user-attachments/assets/a23c179a-b91e-4f85-ba7f-e984ded13b72" />
+     |
 
 ---
 
