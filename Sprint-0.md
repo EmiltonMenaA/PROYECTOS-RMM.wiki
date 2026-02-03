@@ -42,7 +42,7 @@ El presente proyecto consiste en el diseño y desarrollo de una aplicación admi
 
 - Descripción del problema identificado  
 
-- En la empresa PROYECTOS-RMM, cada encargado de obra genera reportes diarios sobre el progreso de las actividades realizadas. Actualmente, dichos reportes son enviados a través de múltiples aplicaciones de mensajería, lo que provoca una dispersión de la información, falta de estandarización en los datos y dificultad para acceder a un historial organizado de los avances por proyecto.
+En la empresa PROYECTOS-RMM, cada encargado de obra genera reportes diarios sobre el progreso de las actividades realizadas. Actualmente, dichos reportes son enviados a través de múltiples aplicaciones de mensajería, lo que provoca una dispersión de la información, falta de estandarización en los datos y dificultad para acceder a un historial organizado de los avances por proyecto.
 
 Esta situación obliga al administrador de la empresa a invertir un tiempo considerable revisando diferentes canales de comunicación para obtener una visión general del estado de las obras, lo cual incrementa el riesgo de pérdida de información, errores de interpretación y retrasos en la toma de decisiones estratégicas.
 
