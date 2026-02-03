@@ -36,11 +36,43 @@
 
 ## **1. Generalidades del Proyecto**
 
+El presente proyecto consiste en el diseño y desarrollo de una aplicación administrativa de gestión de proyectos de obra, orientada a optimizar el seguimiento, control y visualización de avances en una empresa de ingeniería. La solución está dirigida a centralizar la información operativa generada diariamente en los distintos proyectos ejecutados por la empresa PROYECTOS-RMM, mejorando la eficiencia en la supervisión y la toma de decisiones por parte de la administración.
+
 ### 1.1 Descripción del Problema y la Solución Software
 
 - Descripción del problema identificado  
+
+- En la empresa PROYECTOS-RMM, cada encargado de obra genera reportes diarios sobre el progreso de las actividades realizadas. Actualmente, dichos reportes son enviados a través de múltiples aplicaciones de mensajería, lo que provoca una dispersión de la información, falta de estandarización en los datos y dificultad para acceder a un historial organizado de los avances por proyecto.
+
+Esta situación obliga al administrador de la empresa a invertir un tiempo considerable revisando diferentes canales de comunicación para obtener una visión general del estado de las obras, lo cual incrementa el riesgo de pérdida de información, errores de interpretación y retrasos en la toma de decisiones estratégicas.
+
 - Justificación del problema (contexto)
+
+La correcta gestión de proyectos de ingeniería requiere un control constante, estructurado y centralizado de la información relacionada con los avances de obra. La ausencia de una herramienta unificada limita la capacidad del administrador para:
+
+Realizar seguimiento en tiempo real de los proyectos.
+Comparar avances entre diferentes obras y ciudades.
+Acceder de forma rápida a reportes históricos.
+
+Tomar decisiones informadas basadas en datos confiables y organizados.
+
+Por lo anterior, se identifica la necesidad de implementar una solución tecnológica que permita optimizar los procesos de reporte, supervisión y análisis, alineándose con las buenas prácticas de gestión de proyectos y transformación digital.
+
 - Descripción general del software propuesto
+
+Como solución, se propone el desarrollo de una aplicación o software administrativo centralizado, en el cual los colaboradores y encargados de obra puedan registrar y subir reportes diarios de avance de manera estructurada y estandarizada.
+
+El sistema permitirá al administrador:
+
+Visualizar todos los proyectos activos desde una única plataforma.
+
+Filtrar y organizar los proyectos por ciudad, estado y avance.
+
+Consultar el detalle de cada proyecto, incluyendo reportes diarios, progreso acumulado y responsables.
+
+Mantener un historial organizado de la información para análisis y seguimiento.
+
+Esta solución busca mejorar la eficiencia operativa, reducir la dispersión de la información y fortalecer el control administrativo de los proyectos de obra, aportando valor tanto a nivel técnico como estratégico para la empresa.
 
 ---
 
