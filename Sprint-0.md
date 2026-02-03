@@ -45,13 +45,14 @@
 ---
 
 ### **1.2 Personas y Roles del Proyecto**
+### 1.2 Personas y Roles del Proyecto
 
 | Nombre | Correo Institucional | Rol | Foto |
-|------|----------------------|-----|------|
-| **Emilton Mena Acevedo** | emenaa1@eafit.edu.co | Frontend developer<br>Backend developer<br>Analista / Scrum Master<br>Tester / QA | <img src="https://github.com/user-attachments/assets/dd18a01e-5a7f-4ccc-b3a8-a582e086c99f" width="66" height="95" /> |
-| **Mariana Hincapié Henao** | mhincapieh@eafit.edu.co | Frontend developer<br>Tester / QA – Pruebas | — |
-| **Gerónimo Montes Acebedo** | gmontesa@eafit.edu.co | Frontend developer<br>Backend developer<br>UX | <img src="https://github.com/user-attachments/assets/a23c179a-b91e-4f85-ba7f-e984ded13b72" width="120" /> |
- |
+|-------|----------------------|-----|------|
+| Emilton Mena Acevedo | emenaa1@eafit.edu.co | Frontend developer<br>Backend developer<br>Analista / Scrum Master<br>Tester / QA | ![](https://github.com/user-attachments/assets/dd18a01e-5a7f-4ccc-b3a8-a582e086c99f) |
+| Mariana Hincapié Henao | mhincapieh@eafit.edu.co | Frontend developer<br>Tester / QA – Pruebas | — |
+| Gerónimo Montes Acebedo | gmontesa@eafit.edu.co | Frontend developer<br>Backend developer<br>UX | ![](https://github.com/user-attachments/assets/a23c179a-b91e-4f85-ba7f-e984ded13b72) |
+
 
 ---
 
