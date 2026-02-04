@@ -149,7 +149,7 @@ _(Agregar imagen o enlace)_
 
 ### 3.2 Backlog del Producto
 
-- Enlace al backlog en la herramienta de gestión
+- https://github.com/users/EmiltonMenaA/projects/5
 - Total de historias de usuario: mínimo 20
 - Total de épicas: mínimo 3
 
