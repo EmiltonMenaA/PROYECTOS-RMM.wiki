@@ -82,7 +82,7 @@ Esta solución busca mejorar la eficiencia operativa, reducir la dispersión de 
 |-------|----------------------|-----|------|
 | Emilton Mena Acevedo | emenaa1@eafit.edu.co | Frontend developer<br>Backend developer<br>Analista / Scrum Master<br>Tester / QA | ![](https://github.com/user-attachments/assets/dd18a01e-5a7f-4ccc-b3a8-a582e086c99f) |
 | Mariana Hincapié Henao | mhincapieh@eafit.edu.co | Frontend developer<br>Tester / QA – Pruebas | — |
-| Gerónimo Montes Acebedo | gmontesa@eafit.edu.co | Frontend developer<br>Backend developer<br>UX | ![](https://github.com/user-attachments/assets/a23c179a-b91e-4f85-ba7f-e984ded13b72) |
+| Gerónimo Montes Acebedo | gmontesa@eafit.edu.co |  Scrum Master<br>Frontend developer<br>Backend developer<br>UX | ![](https://github.com/user-attachments/assets/a23c179a-b91e-4f85-ba7f-e984ded13b72) |
 
 
 ---
