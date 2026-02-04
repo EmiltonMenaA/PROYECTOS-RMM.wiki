@@ -82,7 +82,9 @@ Esta solución busca mejorar la eficiencia operativa, reducir la dispersión de 
 |-------|----------------------|-----|------|
 | Emilton Mena Acevedo | emenaa1@eafit.edu.co | Frontend developer<br>Backend developer<br>Analista / Scrum Master<br>Tester / QA | ![](https://github.com/user-attachments/assets/dd18a01e-5a7f-4ccc-b3a8-a582e086c99f) |
 | Mariana Hincapié Henao | mhincapieh@eafit.edu.co | Frontend developer<br>Tester / QA – Pruebas | — |
-| Gerónimo Montes Acebedo | gmontesa@eafit.edu.co |  Scrum Master<br>Frontend developer<br>Backend developer<br>UX | ![](https://github.com/user-attachments/assets/a23c179a-b91e-4f85-ba7f-e984ded13b72) |
+| Gerónimo Montes Acebedo | gmontesa@eafit.edu.co |  Scrum Master<br>Frontend developer<br>Backend developer<br>UX | ![](
+<img width="836" height="1024" alt="image" src="https://github.com/user-attachments/assets/2b06f05b-cb00-49df-94ff-c29d94148b12" />
+) |
 
 
 ---
@@ -90,9 +92,59 @@ Esta solución busca mejorar la eficiencia operativa, reducir la dispersión de 
 ### **1.3 Público Objetivo y Contexto**
 
 - Tipos de usuarios del sistema
+
+El sistema está dirigido a los siguientes tipos de usuarios:
+
+Administrador del sistema (Gerente / Dueño de la empresa):
+Usuario con acceso total a la plataforma. Es responsable de la supervisión general de los proyectos, la consulta de reportes, el análisis de avances y la toma de decisiones estratégicas.
+
+Encargados de obra:
+Usuarios responsables de registrar y actualizar los reportes diarios de avance de cada proyecto. Proveen información detallada sobre el estado de la obra, actividades realizadas y progreso alcanzado.
+
+Colaboradores técnicos (opcional):
+Usuarios con permisos limitados que pueden apoyar en el registro de información, carga de evidencias o actualización de datos específicos bajo supervisión del encargado de obra.
+
 - Características principales
+
+Los usuarios del sistema presentan las siguientes características:
+
+Experiencia en el sector de ingeniería y construcción.
+
+Uso frecuente de dispositivos móviles y equipos de cómputo.
+
+Necesidad de acceder a la información de forma rápida, clara y centralizada.
+
+Conocimientos básicos en el uso de aplicaciones web o móviles.
+
+Enfoque en la gestión eficiente del tiempo y la toma de decisiones basada en datos.
+
 - Sistemas de software que interactúan
+
+El sistema puede interactuar directa o indirectamente con los siguientes componentes de software:
+
+Navegadores web (Google Chrome, Microsoft Edge, Mozilla Firefox).
+
+Servicios de almacenamiento para el resguardo de reportes y evidencias.
+
+Servicios de correo electrónico para notificaciones y alertas del sistema.
+
+Sistemas operativos de escritorio y móviles.
+
+Estas interacciones permiten garantizar la accesibilidad, disponibilidad y comunicación eficiente entre los usuarios y la plataforma
+
 - Hardware involucrado
+
+El hardware requerido para el uso del sistema incluye:
+
+Dispositivos móviles (smartphones o tablets) utilizados por los encargados de obra para registrar reportes desde el lugar de trabajo.
+
+Equipos de cómputo (portátiles o de escritorio) utilizados por el administrador para la gestión y supervisión de los proyectos.
+
+Servidores en la nube encargados del procesamiento, almacenamiento y respaldo de la información.
+
+Conexión a internet estable para el acceso y sincronización de los datos.
+
+
 
 **Diagrama de contexto:**  
 _(Agregar imagen o enlace)_
