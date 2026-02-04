@@ -160,8 +160,13 @@ _(Agregar imagen o enlace)_
 ### **1.5 Glosario de Términos**
 
 | Término | Definición |
-|-------|------------|
-|       |            |
+|--------|------------|
+| Aplicación administrativa | Software diseñado para gestionar, organizar y supervisar información relacionada con proyectos y procesos internos de una empresa. |
+| Encargado de obra | Persona responsable de supervisar y reportar los avances diarios de un proyecto de construcción o ingeniería. |
+| Reporte diario | Registro que contiene la información sobre las actividades realizadas y el progreso alcanzado en una obra durante un día específico. |
+| Proyecto | Conjunto de actividades planificadas con un objetivo definido, ejecutadas dentro de un tiempo y presupuesto determinados. |
+| Scrum Master | Rol encargado de facilitar la metodología ágil Scrum y asegurar el correcto desarrollo del proceso de trabajo. |
+| UX (User Experience) | Disciplina enfocada en mejorar la experiencia del usuario al interactuar con un sistema o aplicación. |
 
 ---
 
