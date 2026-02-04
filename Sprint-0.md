@@ -187,11 +187,23 @@ _(Agregar imagen o enlace)_
 ---
 
 ### 2.2 Análisis de la Competencia
-| Aplicación | Empresa | Costo | Diferenciador |
-|-----------|--------|-------|---------------|
-|           |        |       |               |
 
-*(Mínimo 3 aplicaciones)*
+A continuación, se presenta un análisis comparativo de algunas aplicaciones existentes en el mercado que ofrecen funcionalidades relacionadas con la gestión y seguimiento de proyectos, particularmente en el sector de la construcción y la ingeniería.
+
+| Aplicación | Empresa | Costo | Diferenciador |
+|-----------|---------|-------|---------------|
+| Procore | Procore Technologies, Inc. | Suscripción mensual (pago) | Plataforma robusta y especializada en gestión de proyectos de construcción, con múltiples módulos integrados. |
+| Buildertrend | Buildertrend Solutions, Inc. | Suscripción mensual (pago) | Enfoque en la gestión integral de proyectos de construcción, incluyendo cronogramas, presupuestos y comunicación con clientes. |
+| Trello | Atlassian | Versión gratuita y planes pagos | Herramienta flexible y visual basada en tableros, fácil de usar pero no especializada en proyectos de obra. |
+| Microsoft Project | Microsoft | Licencia de pago | Potente herramienta de planificación y control de proyectos, orientada a gestión avanzada, pero con mayor complejidad de uso. |
+
+---
+
+### Análisis comparativo
+
+Si bien las herramientas analizadas ofrecen soluciones para la gestión de proyectos, la mayoría de ellas están diseñadas para un **uso general o corporativo**, o bien presentan **costos elevados** y una complejidad que puede no ajustarse a las necesidades específicas de empresas de ingeniería de tamaño pequeño o mediano.
+
+La solución propuesta se diferencia al ofrecer una **plataforma enfocada específicamente en el registro y seguimiento de reportes diarios de obra**, con una interfaz sencilla y adaptada al contexto operativo de PROYECTOS-RMM, permitiendo una gestión centralizada, eficiente y alineada con las necesidades reales del cliente.
 
 ---
 
