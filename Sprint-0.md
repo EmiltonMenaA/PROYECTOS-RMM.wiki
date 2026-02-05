@@ -194,8 +194,6 @@ A continuación, se presenta un análisis comparativo de algunas aplicaciones ex
 |-----------|---------|-------|---------------|
 | Procore | Procore Technologies, Inc. | Suscripción mensual (pago) | Plataforma robusta y especializada en gestión de proyectos de construcción, con múltiples módulos integrados. |
 | Buildertrend | Buildertrend Solutions, Inc. | Suscripción mensual (pago) | Enfoque en la gestión integral de proyectos de construcción, incluyendo cronogramas, presupuestos y comunicación con clientes. |
-| Trello | Atlassian | Versión gratuita y planes pagos | Herramienta flexible y visual basada en tableros, fácil de usar pero no especializada en proyectos de obra. |
-| Microsoft Project | Microsoft | Licencia de pago | Potente herramienta de planificación y control de proyectos, orientada a gestión avanzada, pero con mayor complejidad de uso. |
 
 ---
 
