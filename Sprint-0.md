@@ -139,52 +139,62 @@ Conexión a internet estable para el acceso y sincronización de los datos.
 
 **Diagrama de contexto:**  
 
+
+Además, `flowchart TB` **debe ir dentro** del bloque `mermaid`.
+
+---
+
+## ✅ SOLUCIÓN (cópiala TAL CUAL)
+
+👉 **Borra lo que tienes y pega exactamente esto** en tu **Wiki o README.md**:
+
+```mermaid
 flowchart TB
 
-    %% Sistema central
-    SGP[ Sistema de Gestión de Proyectos de Obra<br/>PROYECTOS-RMM ]
+%% Sistema central
+SGP[ Sistema de Gestión de Proyectos de Obra<br/>PROYECTOS-RMM ]
 
-    %% Actores
-    ADMIN[Administrador del Sistema<br/>(Gerente / Dueño)]
-    ENCARGADO[Encargado de Obra]
-    COLAB[Colaborador Técnico]
+%% Actores
+ADMIN[Administrador del Sistema<br/>(Gerente / Dueño)]
+ENCARGADO[Encargado de Obra]
+COLAB[Colaborador Técnico]
 
-    %% Sistemas externos
-    EMAIL[Servicio de Correo Electrónico]
-    STORAGE[Servicio de Almacenamiento<br/>en la Nube]
-    BROWSER[Navegador Web]
-    OS[Sistema Operativo<br/>(Desktop / Mobile)]
+%% Sistemas externos
+EMAIL[Servicio de Correo Electrónico]
+STORAGE[Servicio de Almacenamiento<br/>en la Nube]
+BROWSER[Navegador Web]
+OS[Sistema Operativo<br/>(Desktop / Mobile)]
 
-    %% Hardware
-    PC[Equipo de Cómputo]
-    MOBILE[Dispositivo Móvil]
-    CLOUD[Servidor en la Nube]
+%% Hardware
+PC[Equipo de Cómputo]
+MOBILE[Dispositivo Móvil]
+CLOUD[Servidor en la Nube]
 
-    %% Flujos de actores
-    ADMIN -->|Consulta proyectos<br/>Analiza avances<br/>Toma decisiones| SGP
-    SGP -->|Reportes consolidados<br/>Indicadores<br/>Notificaciones| ADMIN
+%% Flujos de actores
+ADMIN -->|Consulta proyectos<br/>Analiza avances<br/>Toma decisiones| SGP
+SGP -->|Reportes consolidados<br/>Indicadores<br/>Notificaciones| ADMIN
 
-    ENCARGADO -->|Registra reportes diarios<br/>Carga evidencias| SGP
-    SGP -->|Confirmación de registro<br/>Estado del proyecto| ENCARGADO
+ENCARGADO -->|Registra reportes diarios<br/>Carga evidencias| SGP
+SGP -->|Confirmación de registro<br/>Estado del proyecto| ENCARGADO
 
-    COLAB -->|Apoyo en carga de información<br/>Evidencias| SGP
-    SGP -->|Acceso limitado<br/>Datos autorizados| COLAB
+COLAB -->|Apoyo en carga de información<br/>Evidencias| SGP
+SGP -->|Acceso limitado<br/>Datos autorizados| COLAB
 
-    %% Flujos con sistemas externos
-    SGP -->|Envía notificaciones| EMAIL
-    EMAIL -->|Entrega notificaciones| ADMIN
+%% Flujos con sistemas externos
+SGP -->|Envía notificaciones| EMAIL
+EMAIL -->|Entrega notificaciones| ADMIN
 
-    SGP -->|Almacena reportes<br/>Evidencias| STORAGE
-    STORAGE -->|Recupera información| SGP
+SGP -->|Almacena reportes<br/>Evidencias| STORAGE
+STORAGE -->|Recupera información| SGP
 
-    %% Infraestructura
-    BROWSER -->|Acceso web| SGP
-    OS -->|Soporte de ejecución| BROWSER
+%% Infraestructura
+BROWSER -->|Acceso web| SGP
+OS -->|Soporte de ejecución| BROWSER
 
-    PC -->|Uso administrativo| BROWSER
-    MOBILE -->|Uso en obra| BROWSER
+PC -->|Uso administrativo| BROWSER
+MOBILE -->|Uso en obra| BROWSER
 
-    SGP -->|Procesamiento y respaldo| CLOUD
+SGP -->|Procesamiento y respaldo| CLOUD
 
 
 ---
