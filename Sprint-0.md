@@ -139,72 +139,44 @@ Conexión a internet estable para el acceso y sincronización de los datos.
 
 **Diagrama de contexto:**  
 
-flowchart TB
+<img width="1138" height="572" alt="image" src="https://github.com/user-attachments/assets/422284a4-af61-4e04-b2ea-9eb6b092188d" />
 
-%% Sistema central
-SGP["Sistema de Gestión de Proyectos de Obra
-PROYECTOS-RMM"]
+<img width="1172" height="590" alt="image" src="https://github.com/user-attachments/assets/ddf24c01-2d28-437f-8754-e1f28ae08999" />
 
-%% Actores
-ADMIN["Administrador del Sistema
-Gerente y Dueño"]
-ENCARGADO["Encargado de Obra"]
-COLAB["Colaborador Técnico"]
-
-%% Sistemas externos
-EMAIL["Servicio de Correo Electrónico"]
-STORAGE["Almacenamiento en la Nube"]
-BROWSER["Navegador Web"]
-OS["Sistema Operativo
-Desktop y Mobile"]
-
-%% Hardware
-PC["Equipo de Cómputo"]
-MOBILE["Dispositivo Móvil"]
-CLOUD["Servidor en la Nube"]
-
-%% Flujos de actores
-ADMIN -->|"Consulta proyectos
-Analiza avances
-Toma decisiones"| SGP
-SGP -->|"Reportes consolidados
-Indicadores
-Notificaciones"| ADMIN
-
-ENCARGADO -->|"Registra reportes diarios
-Carga evidencias"| SGP
-SGP -->|"Confirmación de registro
-Estado del proyecto"| ENCARGADO
-
-COLAB -->|"Apoyo en carga de información
-Evidencias"| SGP
-SGP -->|"Acceso limitado
-Datos autorizados"| COLAB
-
-%% Flujos con sistemas externos
-SGP -->|"Envía notificaciones"| EMAIL
-EMAIL -->|"Entrega notificaciones"| ADMIN
-
-SGP -->|"Almacena reportes
-Evidencias"| STORAGE
-STORAGE -->|"Recupera información"| SGP
-
-%% Infraestructura
-BROWSER -->|"Acceso web"| SGP
-OS -->|"Soporte de ejecución"| BROWSER
-
-PC -->|"Uso administrativo"| BROWSER
-MOBILE -->|"Uso en obra"| BROWSER
-
-SGP -->|"Procesamiento y respaldo"| CLOUD
 
 
 ---
 
 ###** 1.4 Descripción del Proceso de Interacción**
 
-- Flujo de interacción por cada tipo de usuario
-- Descripción textual o diagrama de flujo
+1. Administrador del Sistema (Gerente / Dueño)
+
+El Administrador accede al sistema desde un navegador web utilizando un equipo de cómputo. Tras autenticarse, puede visualizar el panel principal donde se muestran todos los proyectos activos, organizados por ciudad, estado y fechas.
+Desde el sistema puede consultar reportes consolidados, analizar indicadores de avance, revisar evidencias cargadas por los encargados de obra y recibir notificaciones relevantes.
+La información presentada le permite realizar seguimiento estratégico y apoyar la toma de decisiones administrativas y operativas.
+
+<img width="277" height="660" alt="image" src="https://github.com/user-attachments/assets/b4c24ebf-e524-4c35-bc4d-beabeb87623c" />
+
+
+
+2. Encargado de Obra (Construction Site Manager)
+
+El Encargado de Obra accede al sistema principalmente desde un dispositivo móvil en el sitio de trabajo.
+Luego de autenticarse, selecciona el proyecto asignado y registra el reporte diario de avances, incluyendo actividades realizadas, porcentajes de progreso y evidencias fotográficas o documentales.
+Una vez enviado el reporte, el sistema confirma el registro y actualiza el estado del proyecto para su visualización por parte del administrador.
+
+<img width="232" height="647" alt="image" src="https://github.com/user-attachments/assets/5eea11b4-2e3f-4595-bd67-a0f1967bc6e8" />
+
+
+
+3. Colaborador Técnico
+
+El Colaborador Técnico accede al sistema con permisos limitados, generalmente desde un navegador web o dispositivo móvil.
+Su función principal es apoyar al Encargado de Obra en la carga de información, evidencias o actualización de datos específicos.
+El sistema valida los permisos y permite únicamente el acceso a información autorizada, garantizando el control y la seguridad de los datos.
+
+<img width="273" height="655" alt="image" src="https://github.com/user-attachments/assets/a54c560a-7824-4df2-b027-803d1f3a6f8e" />
+
 
 ---
 
