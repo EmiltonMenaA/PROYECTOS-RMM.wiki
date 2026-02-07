@@ -336,11 +336,20 @@ https://github.com/users/EmiltonMenaA/projects/5
 
 ### 3.3 Sprint 1 – Planning
 
-Para cada historia de usuario:
-- Lista de tareas
-- Criterios de aceptación
-- Estimación de esfuerzo
-- Responsable
+La planificación del **Sprint 1** se documenta en la herramienta de gestión de incidencias del proyecto.
+
+Todas las historias de usuario seleccionadas para este sprint se pueden consultar en el siguiente enlace:
+
+https://github.com/EmiltonMenaA/PROYECTOS-RMM/issues?q=is%3Aissue%20state%3Aopen%20label%3A"Sprint%201"
+
+Para **cada historia de usuario incluida en el Sprint 1**, se definen y documentan los siguientes elementos:
+
+- Lista de tareas necesarias para completar la historia de usuario
+- Criterios de aceptación para validar la funcionalidad
+- Estimación del esfuerzo (puntos de historia)
+- Asignación del responsable del equipo
+
+Esta planificación garantiza la trazabilidad, la claridad de responsabilidades y una correcta definición del alcance para el Sprint 1.
 
 ---
 
