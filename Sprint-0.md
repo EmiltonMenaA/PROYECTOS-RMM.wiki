@@ -209,42 +209,79 @@ Se documentó todo el proceso mediante backlog de historias de usuario, planific
 **Lista de Requisitos Funcionales:**
 
 -RF-01. Gestión de cuentas de empleados
+
 El sistema debe permitir al administrador crear, desactivar y eliminar cuentas de empleados.
+
 -RF-02. Definición de roles y permisos
+
 El sistema debe permitir al administrador definir roles y permisos para controlar el acceso a la información.
+
 -RF-03. Creación de proyectos de obra
+
 El sistema debe permitir al administrador crear proyectos de obra con su información básica.
+
 -RF-04. Edición de proyectos
+
 El sistema debe permitir al administrador editar la información de un proyecto existente.
+
 -RF-05. Asignación de supervisores
+
 El sistema debe permitir al administrador asignar supervisores a cada proyecto.
+
 -RF-06. Clasificación de proyectos por ciudad
+
 El sistema debe permitir clasificar los proyectos por ciudad para facilitar su organización y consulta.
+
 -RF-07. Visualización de proyectos activos
+
 El sistema debe permitir al administrador visualizar el listado de proyectos activos.
+
 -RF-08. Registro de reportes diarios
+
 El sistema debe permitir al supervisor registrar reportes diarios de avance asociados a un proyecto.
+
 -RF-09. Edición de reportes diarios
+
 El sistema debe permitir al supervisor editar un reporte del día antes de su cierre.
+
 -RF-10. Carga de evidencias fotográficas
+
 El sistema debe permitir al supervisor tomar y enviar fotos como soporte de los reportes diarios.
+
 -RF-11. Consulta de reportes y fotografías
+
 El sistema debe permitir al administrador consultar los reportes diarios y las fotos asociadas.
+
 -RF-12. Historial de reportes
+
 El sistema debe permitir al administrador visualizar el historial de reportes para analizar la evolución del proyecto.
+
 -RF-13. Porcentaje de avance del proyecto
+
 El sistema debe mostrar el porcentaje de avance de cada proyecto.
+
 -RF-14. Filtro de proyectos por supervisor
+
 El sistema debe permitir filtrar proyectos por supervisor.
+
 -RF-15. Notificaciones de nuevos reportes
+
 El sistema debe notificar al administrador cuando se registre un nuevo reporte.
+
 -RF-16. Exportación de información
+
 El sistema debe permitir exportar la información de los proyectos para generar informes administrativos.
+
 -RF-17. Tablero resumen administrativo
+
 El sistema debe mostrar un tablero resumen con información consolidada de los proyectos.
+
 -RF-18. Comentarios en reportes diarios
+
 El sistema debe permitir al supervisor adjuntar comentarios en los reportes diarios.
+
 -RF-19. Alertas de proyectos retrasados
+
 El sistema debe generar alertas cuando un proyecto presente retrasos.
 
 ---
