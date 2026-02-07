@@ -509,16 +509,60 @@ Estos diagramas permite comprender la estructura y responsabilidades del sistema
 ---
 
 ### 4.4 Descripción de los Componentes
+
+La arquitectura del sistema se basa en una separación clara de responsabilidades mediante componentes modulares, lo que facilita la escalabilidad, el mantenimiento y la evolución del sistema.
+
 | Componente | Descripción | Tecnología |
 |-----------|------------|------------|
-|           |            |            |
+| Frontend Web | Interfaz de usuario para administradores y supervisores. Permite la gestión de proyectos, usuarios y reportes mediante una aplicación web responsiva. | React.js, HTML5, CSS3, JavaScript |
+| Backend API | Proporciona los servicios REST que gestionan la lógica de negocio, validaciones, seguridad y comunicación con la base de datos. | Node.js, Express.js |
+| Módulo de Autenticación y Autorización | Gestiona el inicio de sesión, control de accesos, roles y permisos del sistema. | JWT, bcrypt |
+| Módulo de Gestión de Usuarios | Permite la creación, edición, desactivación y asignación de roles a los usuarios del sistema. | Node.js, Express.js |
+| Módulo de Gestión de Proyectos | Administra la creación, actualización, asignación de supervisores y consulta de proyectos de obra. | Node.js, Express.js |
+| Módulo de Reportes Diarios | Gestiona el registro, consulta y cierre de reportes diarios asociados a los proyectos. | Node.js, Express.js |
+| Módulo de Evidencias Fotográficas | Permite la carga, almacenamiento y consulta de evidencias visuales asociadas a los reportes diarios. | Multer, Cloud Storage |
+| Base de Datos | Almacena la información de usuarios, proyectos, reportes y evidencias garantizando integridad y persistencia. | PostgreSQL |
+| Servicio de Almacenamiento de Archivos | Almacena las evidencias fotográficas de forma segura y escalable. | Cloudinary / AWS S3 |
+| Servicio de Notificaciones | Envía notificaciones automáticas a los administradores cuando se generan nuevos reportes. | Email API / Webhooks |
+
+---
 
 ---
 
 ### 4.5 Diagrama de Componentes del Sistema
 
 - Diagrama arquitectónico
+
+<img width="1082" height="427" alt="image" src="https://github.com/user-attachments/assets/b677960d-ef37-4464-95bc-287968301605" />
+
+
 - Justificación del diseño propuesto
+
+El diseño arquitectónico propuesto sigue una arquitectura en capas, separando claramente la presentación, la lógica de negocio y la persistencia de datos.
+Esta separación permite:
+
+Facilitar el mantenimiento y la escalabilidad del sistema
+
+Aislar cambios en la interfaz sin afectar la lógica de negocio
+
+Reutilizar los servicios del backend mediante una API REST
+
+Implementar mecanismos de seguridad centralizados
+
+Integrar servicios externos como almacenamiento y notificaciones
+
+La elección de tecnologías modernas y ampliamente adoptadas garantiza estabilidad, soporte comunitario y facilidad de evolución en futuros sprints.
+
+**Descripción de la arquitectura**
+
+El sistema está diseñado bajo una arquitectura en capas, donde cada capa tiene responsabilidades bien definidas:
+
+- **Capa de Presentación:** proporciona la interfaz gráfica para administradores y supervisores.
+- **Capa de Aplicación:** centraliza la lógica de negocio y expone los servicios mediante una API REST.
+- **Capa de Seguridad:** gestiona autenticación y autorización mediante roles y permisos.
+- **Capa de Persistencia:** almacena la información del sistema garantizando integridad y consistencia.
+- **Servicios Externos:** permiten el almacenamiento de evidencias y el envío de notificaciones sin acoplar el sistema a una implementación específica.
+
 
 ---
 
