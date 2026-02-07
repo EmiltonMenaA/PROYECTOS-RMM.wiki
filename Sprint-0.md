@@ -483,7 +483,8 @@ Archivo visual asociado a un reporte diario como soporte del avance.
 
 Este diagrama representa el modelo de dominio del sistema, mostrando las entidades principales, sus atributos relevantes y las relaciones necesarias para soportar la gestión de proyectos, usuarios y reportes.
 
-<img width="6071" height="2520" alt="image" src="https://github.com/user-attachments/assets/3ffb46c4-1243-4441-9821-d5d3387a787c" />
+<img width="786" height="372" alt="image" src="https://github.com/user-attachments/assets/9596d921-d146-4572-9cd1-a4bdffd16c1a" />
+
 
 
 
@@ -491,14 +492,15 @@ Este diagrama representa el modelo de dominio del sistema, mostrando las entidad
 
 Este diagrama entidad–relación define la estructura de la base de datos, garantizando integridad referencial, control de accesos mediante roles y trazabilidad completa de los reportes y evidencias
 
-<img width="4943" height="7955" alt="image" src="https://github.com/user-attachments/assets/ba4ece78-bbda-4a3c-9b30-2c1b00cf8c7f" />
+<img width="971" height="881" alt="image" src="https://github.com/user-attachments/assets/fbeb110f-6ae2-44b9-97a2-86e64cf7dfb0" />
+
 
 
 - Diagrama de contexto acotado
 
 El diagrama de contexto acotado define claramente los límites del sistema, sus módulos internos y las interacciones con actores y servicios externos, permitiendo comprender el alcance arquitectónico de la solución.
 
-<img width="8192" height="1817" alt="image" src="https://github.com/user-attachments/assets/e4b92887-4a7d-476d-b05b-60371f5f8016" />
+<img width="1192" height="277" alt="image" src="https://github.com/user-attachments/assets/ccc1f058-518a-40ba-80bd-ece8a4052267" />
 
 **Justificación:**  
 Estos diagramas permite comprender la estructura y responsabilidades del sistema desde una perspectiva de arquitectura y dominio del negocio.
