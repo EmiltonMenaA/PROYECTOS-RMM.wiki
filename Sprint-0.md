@@ -355,32 +355,154 @@ Esta planificación garantiza la trazabilidad, la claridad de responsabilidades 
 
 #  Diseño de la Arquitectura
 
-### 4.1 Alcance del MVP
-- Alcance del MVP frente a la solución completa
-- Funcionalidades incluidas
-- Funcionalidades excluidas
+### Alcance del MVP frente a la solución completa
+El MVP incluye únicamente las funcionalidades necesarias para demostrar el funcionamiento del sistema de extremo a extremo.  
+Las características avanzadas relacionadas con analítica, automatización y generación de reportes serán desarrolladas en sprints posteriores.
+
+---
+
+### Funcionalidades incluidas
+Las siguientes funcionalidades hacen parte del MVP:
+
+- Gestión básica de cuentas de empleados
+- Definición de roles y permisos de acceso
+- Creación de proyectos de obra
+- Asignación de supervisores a proyectos
+- Visualización de proyectos activos
+- Registro de reportes diarios de avance
+- Carga de evidencias fotográficas asociadas a los reportes
+- Consulta de reportes por parte del administrador
+
+---
+
+### Funcionalidades excluidas
+Las siguientes funcionalidades no se incluyen en el MVP y se consideran para futuras iteraciones:
+
+- Tableros administrativos avanzados y analítica
+- Alertas automáticas por retrasos en proyectos
+- Exportación de información a formatos externos (PDF, Excel)
+- Análisis histórico y visualización de tendencias
+- Edición y comentarios de reportes luego de su cierre
+- Filtros avanzados y clasificación detallada de proyectos
+- Integración con sistemas externos o servicios de terceros
+
+---
 
 ---
 
 ### 4.2 Dimensiones del Sistema y Requisitos No Funcionales
-- Cantidad de usuarios esperados
-- Tiempos de respuesta
-- Peticiones por segundo
-- Seguridad
-- Accesibilidad
-- Usabilidad
+
+### Cantidad de usuarios esperados
+El sistema está diseñado inicialmente para soportar entre **5 y 25 usuarios concurrentes**, distribuidos entre administradores y supervisores de obra.
+
+---
+
+### Tiempos de respuesta
+Lo que tenemos pensado es que nuestro sistema logre 
+- Consultas y operaciones básicas: **≤ 2 segundos**
+- Registro de reportes y carga de información: **≤ 3 segundos**
+- Carga de evidencias fotográficas: **≤ 5 segundos**, dependiendo de la conectividad
+
+---
+
+### Peticiones por segundo
+El sistema deberá soportar aproximadamente **20 a 30 peticiones por segundo** en condiciones normales de operación, considerando el uso simultáneo de múltiples supervisores en campo.
+
+---
+
+### Seguridad
+
+- Autenticación mediante usuario y contraseña
+- Control de acceso basado en roles y permisos
+- Protección de datos sensibles
+- Validación de entradas para prevenir accesos no autorizados
+
+---
+
+### Accesibilidad
+
+- Interfaz accesible desde navegadores web modernos
+- Diseño responsivo para dispositivos móviles y tablets
+- Uso de contrastes adecuados y tipografías legibles
+
+---
+
+### Usabilidad
+- Interfaz intuitiva y de fácil aprendizaje
+- Flujo de navegación claro y consistente
+- Minimización de pasos para registrar reportes
+- Mensajes de error claros y comprensibles
+
+---
 
 ---
 
 ### 4.3 Modelado del Dominio
 
-- Entidades principales
-- Descripción de cada entidad
+### Entidades principales
+
+Las siguientes entidades representan los elementos clave del dominio del negocio:
+
+- Usuario
+- Rol
+- Permiso
+- Proyecto
+- Supervisor
+- Reporte Diario
+- Evidencia Fotográfica
+
+---
+
+### Descripción de las entidades
+
+**Usuario**  
+Representa a los empleados que acceden al sistema. Puede tener diferentes roles.
+
+**Rol**  
+Define el conjunto de permisos asociados a un tipo de usuario.
+
+**Permiso**  
+Establece las acciones que un rol puede ejecutar dentro del sistema.
+
+**Proyecto**  
+Representa una obra de construcción registrada en el sistema.
+
+**Supervisor**  
+Usuario responsable del seguimiento y reporte del avance de un proyecto.
+
+**Reporte Diario**  
+Registro del avance diario de una obra, generado por el supervisor.
+
+**Evidencia Fotográfica**  
+Archivo visual asociado a un reporte diario como soporte del avance.
+
+---
 
 **Diagramas:**
 - Diagrama de clases
+
+Este diagrama representa el modelo de dominio del sistema, mostrando las entidades principales, sus atributos relevantes y las relaciones necesarias para soportar la gestión de proyectos, usuarios y reportes.
+
+<img width="6071" height="2520" alt="image" src="https://github.com/user-attachments/assets/3ffb46c4-1243-4441-9821-d5d3387a787c" />
+
+
+
 - Diagrama entidad-relación
+
+Este diagrama entidad–relación define la estructura de la base de datos, garantizando integridad referencial, control de accesos mediante roles y trazabilidad completa de los reportes y evidencias
+
+<img width="4943" height="7955" alt="image" src="https://github.com/user-attachments/assets/ba4ece78-bbda-4a3c-9b30-2c1b00cf8c7f" />
+
+
 - Diagrama de contexto acotado
+
+El diagrama de contexto acotado define claramente los límites del sistema, sus módulos internos y las interacciones con actores y servicios externos, permitiendo comprender el alcance arquitectónico de la solución.
+
+<img width="8192" height="1817" alt="image" src="https://github.com/user-attachments/assets/e4b92887-4a7d-476d-b05b-60371f5f8016" />
+
+**Justificación:**  
+Estos diagramas permite comprender la estructura y responsabilidades del sistema desde una perspectiva de arquitectura y dominio del negocio.
+
 
 ---
 
