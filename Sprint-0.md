@@ -10,16 +10,18 @@
 
 ### **Evidencias de las Ceremonias**
 
-- Planeación del Sprint
-- Reuniones con el cliente
-- Retrospectivas 
+
+Falta reuniones por teams 
 
 
 ****Evidencias:****
 
-- Grabaciones
-- Fotos
-- Actas de reunión
+<img width="468" height="623" alt="image" src="https://github.com/user-attachments/assets/9078c583-2bb3-4061-b45b-e614394f8b8e" />
+
+<img width="376" height="662" alt="image" src="https://github.com/user-attachments/assets/107e88fa-8802-4c2c-8117-9a0e295df14b" />
+
+<img width="611" height="661" alt="image" src="https://github.com/user-attachments/assets/1c288b98-a8ab-4b47-90ff-b154c4eacef4" />
+
 
 ---
 
