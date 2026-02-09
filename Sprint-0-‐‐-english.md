@@ -543,9 +543,11 @@ The system is designed under a layered architecture, where each layer has well-d
 
 ### **5.2 Prototype Testing**
 
-- Initial test cases  
-- User acceptance results  
-- Observations  
+As part of the process of defining and validating requirements, a low-fidelity functional prototype was developed in Figma, which allowed for the visual representation of the interaction flow of the PROYECTOS-RMM system, especially from the perspective of the System Administrator and Project Managers.
+
+The prototype served as a basis for defining use cases, validating functional requirements, and formulating acceptance criteria, reducing ambiguities and facilitating early validation with the client.
+
+As observations, we realized that it is necessary to prioritize that the tool is as intuitive as possible.
 
 ---
 
