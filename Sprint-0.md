@@ -570,8 +570,10 @@ El sistema está diseñado bajo una arquitectura en capas, donde cada capa tiene
 
 ### 5.1 Prototipo
 
-- Enlace al prototipo interactivo
-- Herramienta utilizada
+- Enlace al prototipo interactivo:
+
+ https://www.figma.com/design/c1FC3xzmTjpPmafS71E8fu/Sin-t%C3%ADtulo?node-id=0-1&t=1pT2bjYqKPdW1d1a-1
+- La herramienta utiliza fue figma.com
 
 ---
 
