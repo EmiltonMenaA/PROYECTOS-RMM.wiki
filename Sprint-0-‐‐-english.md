@@ -10,17 +10,23 @@
 
 ### **Ceremony Evidence**
 
-- Sprint Planning  
-- Client meetings  
-- Retrospectives  
+<img width="1832" height="712" alt="image" src="https://github.com/user-attachments/assets/a763a012-d50c-4dd4-8bc7-81adc173dd4a" />
+
+<img width="1886" height="862" alt="image" src="https://github.com/user-attachments/assets/760ce094-f04f-4097-a8b0-5c79c33a8a0a" />
 
 ****Evidence:****
 
-- Recordings  
-- Photos  
-- Meeting minutes  
+
+<img width="468" height="623" alt="image" src="https://github.com/user-attachments/assets/9078c583-2bb3-4061-b45b-e614394f8b8e" />
+
+<img width="376" height="662" alt="image" src="https://github.com/user-attachments/assets/107e88fa-8802-4c2c-8117-9a0e295df14b" />
+
+<img width="611" height="661" alt="image" src="https://github.com/user-attachments/assets/1c288b98-a8ab-4b47-90ff-b154c4eacef4" />
 
 ---
+
+
+
 
 # **Product Definition**
 
