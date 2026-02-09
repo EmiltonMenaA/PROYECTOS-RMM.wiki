@@ -10,8 +10,10 @@
 
 ### **Evidencias de las Ceremonias**
 
+<img width="1832" height="712" alt="image" src="https://github.com/user-attachments/assets/a763a012-d50c-4dd4-8bc7-81adc173dd4a" />
 
-Falta reuniones por teams 
+<img width="1886" height="862" alt="image" src="https://github.com/user-attachments/assets/760ce094-f04f-4097-a8b0-5c79c33a8a0a" />
+
 
 
 ****Evidencias:****
