@@ -536,8 +536,8 @@ The system is designed under a layered architecture, where each layer has well-d
 
 ### **5.1 Prototype**
 
-- Link to interactive prototype  
-- Tool used  
+- Link to interactive prototype: https://www.figma.com/design/c1FC3xzmTjpPmafS71E8fu/Sin-t%C3%ADtulo?node-id=0-1&t=1pT2bjYqKPdW1d1a-1
+- Tool used  is Figma
 
 ---
 
