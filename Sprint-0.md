@@ -579,9 +579,9 @@ El sistema está diseñado bajo una arquitectura en capas, donde cada capa tiene
 
 ### 5.2 Prueba de Prototipo
 
-- Casos de prueba iniciales
-- Resultados de aceptación del usuario
-- Observaciones
+Como parte del proceso de definición y validación de requisitos, se desarrolló un prototipo funcional de baja en Figma, el cual permitió representar visualmente el flujo de interacción del sistema PROYECTOS-RMM, especialmente desde la perspectiva del Administrador del sistema y los Encargados de obra.
+
+El prototipo sirvió como base para la definición de casos de uso, la validación de los requisitos funcionales y la formulación de criterios de aceptación, reduciendo ambigüedades y facilitando la validación temprana con el cliente
 
 ---
 
