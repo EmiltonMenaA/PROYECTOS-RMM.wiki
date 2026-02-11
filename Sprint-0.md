@@ -314,8 +314,8 @@ La solución propuesta se diferencia al ofrecer una **plataforma enfocada espec�
 ## 3. User Story Mapping y Backlog del Producto
 
 ### 3.1 Story Mapping
-- Descripción del enfoque utilizado
-- Enlace a Miro / Canva / Herramienta externa
+
+- Enlace a Miro: https://miro.com/welcomeonboard/eXlrQWdMUnAwRXZnYmsyOHoxUVNDWGFqbWF4cFBZSHpERTY1WUlzTzYrYTArL09UNllQVnR4MFl3dUJ3TVd1UWVlcEJoMWhMYlVKSldsMmxlWWZwd0FXWEJveW9uTFEwclZBZnBqYmNDcTVqY091ZzVrSUNTQ3VJaUo0RG9hVGNBd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=936121857540
 
 ---
 
