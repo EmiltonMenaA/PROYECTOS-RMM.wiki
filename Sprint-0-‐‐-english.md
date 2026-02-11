@@ -291,8 +291,9 @@ The proposed solution differentiates itself by offering a **platform specificall
 
 ### **3.1 Story Mapping**
 
-- Description of the applied approach  
-- Link to Miro / Canva / External tool  
+- Link to Miro: 
+
+https://miro.com/welcomeonboard/eXlrQWdMUnAwRXZnYmsyOHoxUVNDWGFqbWF4cFBZSHpERTY1WUlzTzYrYTArL09UNllQVnR4MFl3dUJ3TVd1UWVlcEJoMWhMYlVKSldsMmxlWWZwd0FXWEJveW9uTFEwclZBZnBqYmNDcTVqY091ZzVrSUNTQ3VJaUo0RG9hVGNBd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=936121857540
 
 ---
 
