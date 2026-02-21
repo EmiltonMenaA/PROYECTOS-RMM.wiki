@@ -10,27 +10,26 @@ PROYECTOS-RMM es una empresa colombiana de ingeniería especializada en:
 - Transferencia de tecnología  
 - Project Management (PM, PMO, QA/QC)
 
-La empresa presta servicios a sectores industriales como el cementero, energético e infraestructura, ejecutando desde la formulación conceptual hasta el montaje, comisionamiento y cierre de proyectos :contentReference[oaicite:0]{index=0}.
+La empresa presta servicios a sectores industriales como el cementero, energético e infraestructura, ejecutando desde la formulación conceptual hasta el montaje, comisionamiento y cierre de proyectos.
 
-Opera principalmente en Medellín y Barranquilla :contentReference[oaicite:1]{index=1} y ha desarrollado proyectos de gran escala como:
+Opera principalmente en Medellín y Barranquilla, ha desarrollado proyectos de gran escala como:
 
-- Montajes en plantas cementeras (CEMEX, ARGOS, entre otros) :contentReference[oaicite:2]{index=2}  
-- Planta de biomasa de 25 MW en Casanare :contentReference[oaicite:3]{index=3}  
-- Servicios civiles e infraestructura en Antioquia :contentReference[oaicite:4]{index=4}  
+- Montajes en plantas cementeras (CEMEX, ARGOS, entre otros) 
+- Planta de biomasa de 25 MW en Casanare 
+- Servicios civiles e infraestructura en Antioquia  
 
-La empresa se caracteriza por ofrecer soluciones técnicas especializadas con altos estándares de calidad, respaldadas por sistemas integrados de gestión ISO 9001, ISO 14001 e ISO 45001 :contentReference[oaicite:5]{index=5}.
-
+La empresa se caracteriza por ofrecer soluciones técnicas especializadas con altos estándares de calidad, respaldadas por sistemas integrados de gestión ISO 9001, ISO 14001 e ISO 45001.
 ---
 
 ## 1.2 Misión y Visión
 
 ### Misión
 
-Brindar soluciones de ingeniería innovadoras y sostenibles, superando las expectativas de los clientes mediante experiencia y tecnología confiable :contentReference[oaicite:6]{index=6}.
+Brindar soluciones de ingeniería innovadoras y sostenibles, superando las expectativas de los clientes mediante experiencia y tecnología confiable.
 
 ### Visión
 
-Ser líderes en ingeniería en Colombia y expandir presencia internacional, destacándose por confiabilidad y visión en proyectos emblemáticos :contentReference[oaicite:7]{index=7}.
+Ser líderes en ingeniería en Colombia y expandir presencia internacional, destacándose por confiabilidad y visión en proyectos emblemáticos.
 
 ### Coherencia con la solución propuesta
 
