@@ -142,7 +142,7 @@ Supervisor o Encargado de obra
 
 ## 3.1 Descripción del Producto
 
-**Producto:** Aplicación Administrativa de Gestión de Proyectos de Obra – PROYECTOS-RMM.
+**Producto:** ObraTrack es una aplicación Administrativa de Gestión de Proyectos de Obra – PROYECTOS-RMM.
 
 Es una plataforma web centralizada que permite:
 
