@@ -326,6 +326,7 @@ Para detalles exhaustivos, consulta:
 
 -[README.md](https://github.com/EmiltonMenaA/PROYECTOS-RMM/blob/main/README.md) - Documentación general del proyecto
  
-- https://github.com/EmiltonMenaA/PROYECTOS-RMM/blob/main/VERIFICACION_ESTANDARES.md
+- https://github.com/EmiltonMenaA/PROYECTOS-RMM/blob/main/VERIFICACION_ESTANDARES.md - Documentación Estandares
+
 
 ---
