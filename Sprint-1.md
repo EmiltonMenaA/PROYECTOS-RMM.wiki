@@ -325,7 +325,7 @@ Para detalles exhaustivos, consulta:
 -[ANALISIS_ESTATICO.md](https://github.com/EmiltonMenaA/PROYECTOS-RMM/blob/main/ANALISIS_ESTATICO.md) - Herramientas de análisis estático
 
 -[README.md](https://github.com/EmiltonMenaA/PROYECTOS-RMM/blob/main/README.md) - Documentación general del proyecto
-
--VERIFICACION_ESTANDARES.md
+ 
+- https://github.com/EmiltonMenaA/PROYECTOS-RMM/blob/main/VERIFICACION_ESTANDARES.md
 
 ---
