@@ -218,6 +218,106 @@ Mientras herramientas como Trello gestionan tareas generales, la solución propu
 - Se alinea a sistemas integrados de gestión  
 - Está pensada para el contexto empresarial colombiano  
 
+# Diseño de casos de pruebas funcionales
+
+## 1. Casos de Prueba (CP)
+
+### HU-01 – Gestión de cuentas de empleados
+
+**Criterio de aceptación**  
+Dado que el administrador está autenticado, cuando crea un usuario con datos válidos, el sistema debe registrarlo correctamente.
+
+**CP-01**
+- **Entrada:** nombre, correo, rol válido  
+- **Acción:** crear usuario  
+- **Resultado esperado:** usuario creado y visible en el sistema  
+
+---
+
+### HU-03 – Creación de proyectos
+
+**Criterio de aceptación**  
+Dado que el administrador accede al sistema, cuando crea un proyecto con datos válidos, este debe guardarse correctamente.
+
+**CP-02**
+- **Entrada:** nombre del proyecto, ciudad, fecha  
+- **Acción:** crear proyecto  
+- **Resultado esperado:** proyecto visible en el dashboard  
+
+---
+
+### HU-05 – Asignación de supervisores
+
+**Criterio de aceptación**  
+Dado que el administrador selecciona un proyecto, cuando asigna un supervisor, este debe quedar vinculado correctamente.
+
+**CP-03**
+- **Entrada:** proyecto + supervisor  
+- **Acción:** asignar supervisor  
+- **Resultado esperado:** supervisor asignado correctamente  
+
+---
+
+### HU-08 – Registro de reportes diarios
+
+**Criterio de aceptación**  
+Dado que el supervisor está autenticado, cuando registra un reporte con datos válidos, el sistema debe guardarlo correctamente.
+
+**CP-04**
+- **Entrada:** descripción + porcentaje de avance  
+- **Acción:** registrar reporte  
+- **Resultado esperado:** reporte almacenado correctamente  
+
+---
+
+### HU-10 – Carga de evidencias fotográficas
+
+**Criterio de aceptación**  
+Dado que el supervisor registra un reporte, cuando adjunta una imagen válida, esta debe cargarse correctamente.
+
+**CP-05**
+- **Entrada:** imagen JPG válida  
+- **Acción:** subir imagen  
+- **Resultado esperado:** imagen almacenada correctamente  
+
+---
+
+### HU-11 – Consulta de reportes
+
+**Criterio de aceptación**  
+Dado que el administrador accede a un proyecto, cuando consulta los reportes, estos deben visualizarse correctamente.
+
+**CP-06**
+- **Entrada:** selección de proyecto  
+- **Acción:** consultar reportes  
+- **Resultado esperado:** lista de reportes visible  
+
+---
+
+## 2. Ejecución de Pruebas
+
+Se ejecutaron los casos de prueba definidos sobre el MVP desarrollado.
+
+| Caso de Prueba | Resultado esperado | Resultado obtenido | 
+|---------------|------------------|-------------------|
+| CP-01 | Usuario creado | Usuario creado correctamente | 
+| CP-02 | Proyecto creado | Proyecto visible en dashboard | 
+| CP-03 | Supervisor asignado | Asignación correcta | 
+| CP-04 | Reporte registrado | Reporte almacenado | 
+| CP-05 | Imagen subida | Imagen cargada parcialmente | 
+| CP-06 | Reportes visibles | Consulta exitosa | 
+
+<img width="1863" height="892" alt="image" src="https://github.com/user-attachments/assets/40d35967-4702-46a0-bd1d-61dcdb420c80" />
+<img width="1853" height="879" alt="image" src="https://github.com/user-attachments/assets/672674c6-f956-4ff3-ad63-49335c74587b" />
+<img width="1866" height="944" alt="image" src="https://github.com/user-attachments/assets/5569376b-d738-4cb8-a169-d9345a75b6a6" />
+<img width="1857" height="946" alt="image" src="https://github.com/user-attachments/assets/827e82ec-7653-46de-ab41-9dc5616c4aec" />
+<img width="1468" height="479" alt="image" src="https://github.com/user-attachments/assets/687649df-5db8-4cbb-a882-b7bb410e79ff" />
+<img width="1455" height="450" alt="image" src="https://github.com/user-attachments/assets/70bf3e2f-f848-40ad-93b3-f0e1b324b940" />
+<img width="1870" height="962" alt="image" src="https://github.com/user-attachments/assets/09655f67-fceb-4e49-a3da-afbcaf4f894d" />
+<img width="1469" height="132" alt="image" src="https://github.com/user-attachments/assets/ec32f003-2520-47b3-a831-84006509c404" />
+
+
+---
 
 # Calidad del Software
 
