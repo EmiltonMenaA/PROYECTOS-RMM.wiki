@@ -3,9 +3,7 @@ Test 1
 CP-01: 
 Usuario creado  Usuario -- creado correctamente
 
-<img width="1805" height="892" al
-<img width="1191" height="73" alt="image" src="https://github.com/user-attachments/assets/562e38ad-1eaf-4287-99ce-e5750d619ddd" />
-t="image" src="https://github.com/user-attachments/assets/21f4a826-9ce0-449b-948c-74407915dd1c" />
+<img width="1805" height="892" alt="image" src="https://github.com/user-attachments/assets/21f4a826-9ce0-449b-948c-74407915dd1c" />
 
 Digitar los datos y guaradar 
 
@@ -13,7 +11,7 @@ Digitar los datos y guaradar
 
 creado correctamente
 
-<img width="1191" height="73" alt="image" src="https://github.com/user-attachments/assets/f4db7532-9ddf-4daa-bbab-6a616e9e767d" />
+<img width="1191" height="73" alt="image" src="https://github.com/user-attachments/assets/562e38ad-1eaf-4287-99ce-e5750d619ddd" />
 
 
 
