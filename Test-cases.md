@@ -37,9 +37,12 @@ Asignación correcta:
 
 CP-04 | Reporte registrado | Reporte almacenado
 
+<img width="1469" height="132" alt="image" src="https://github.com/user-attachments/assets/ec32f003-2520-47b3-a831-84006509c404" />
+
 CP-05 | Imagen subida | Imagen cargada parcialmente
 
 <img width="1870" height="962" alt="image" src="https://github.com/user-attachments/assets/09655f67-fceb-4e49-a3da-afbcaf4f894d" />
 
 CP-06 | Reportes visibles | Consulta exitosa
-<img width="1469" height="132" alt="image" src="https://github.com/user-attachments/assets/ec32f003-2520-47b3-a831-84006509c404" />
+
+<img width="1822" height="770" alt="image" src="https://github.com/user-attachments/assets/9709dd73-f778-40c0-9491-c7eb80925a6e" />
