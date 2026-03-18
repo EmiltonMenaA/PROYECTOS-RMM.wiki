@@ -629,7 +629,8 @@ Given that the administrator accesses a project, when they query the reports, th
 ## 2. Test Execution
 
 All defined test cases were executed against the developed MVP.
-[ Test ](https://github.com/EmiltonMenaA/PROYECTOS-RMM/wiki/Test-cases)
+
+[ Ver casos de prueba](https://github.com/EmiltonMenaA/PROYECTOS-RMM/wiki/Test-cases)
 
 | Test Case | Expected Result | Obtained Result |
 |-----------|----------------|-----------------|
