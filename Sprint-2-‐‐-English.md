@@ -1,5 +1,4 @@
 
-# Project Integrator 2 - Sprint 2
 
 ## Important Notes
 
