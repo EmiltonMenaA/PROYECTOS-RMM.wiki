@@ -67,50 +67,70 @@ Son costos asociados a la cantidad de productos o clientes.
 
 ### 1.2. Riesgos
 
-#### Inventario de Riesgos
+# Inventario y gestión de riesgos — Proyecto RMM
 
-Identifique los posibles riesgos asociados al desarrollo y operación del proyecto.
+Sistema web de gestión de obras: React/Vite, Node/Express, PostgreSQL, JWT, evidencias fotográficas (almacenamiento local / Cloudinary / AWS S3).
+
+---
+
+## Inventario de riesgos
 
 | Código | Riesgo | Descripción |
-|---|---|---|
-| R1 | Falla del servidor | Interrupción de la potencia durante 5 minutos por falla en la UPS |
-| R2 | | |
-| R3 | | |
+|--------|--------|-------------|
+| R1 | Falla del servidor (energía) | Corte o flaqueo de alimentación que deja el host sin servicio unos minutos por falla de la UPS u otro componente eléctrico. |
+| R2 | Indisponibilidad o fallo de la base de datos | PostgreSQL detenido, error de conexión, disco lleno o corrupción, o restauración fallida: la API deja de servir y afecta integridad/continuidad de proyectos, reportes y metadatos de evidencias. |
+| R3 | Compromiso de seguridad o pérdida de activos | Fuga de `JWT_SECRET` u otras credenciales (p. ej. `.env` mal gestionado), ataque a autenticación o a carga de archivos; o pérdida de copias de fotos (S3, Cloudinary o almacenamiento local) por borrado, cuota o error de copias de respaldo. |
 
-#### Matriz de Probabilidad e Impacto
+*Ajustar descripcores de probabilidad/impacto según el criterio del equipo o la asignatura.*
 
-Ubique los riesgos en la siguiente matriz:
+---
 
-|  | **Despreciable** | **Marginal** | **Moderado** | **Crítico** | **Catastrófico** |
-|---|---|---|---|---|---|
-| **Seguro** | Riesgo Bajo | Riesgo Moderado | Riesgo Alto | Riesgo Extremo | Riesgo Extremo |
-| **Muy Probable** | Riesgo Mínimo | Riesgo Bajo | Riesgo Moderado | Riesgo Moderado | Riesgo Extremo |
-| **Posible** | Riesgo Mínimo | Riesgo Bajo | Riesgo Moderado | Riesgo Moderado | Riesgo Alto |
-| **Poco Probable** | Riesgo Mínimo | Riesgo Bajo | Riesgo Bajo | Riesgo Moderado | Riesgo Alto |
-| **Raro** | Riesgo Mínimo | Riesgo Mínimo | Riesgo Bajo | Riesgo Moderado | Riesgo Alto |
+## Matriz de probabilidad e impacto (ubicación sugerida)
 
-#### Matriz RACI
+Cruzar la **fila (probabilidad)** con la **columna (impacto)** y anotar el código en la celda correspondiente.
 
-Use la matriz RACI (R: Responsible, A: Accountable, C: Consulted, I: Informed) para establecer el nivel de involucramiento de las personas en el proyecto; incluido el Product Owner.
+|  | Despreciable | Marginal | Moderado | Crítico | Catastrófico |
+|--|:------------:|:--------:|:--------:|:-------:|:--------------:|
+| **Seguro** | — | — | — | — | — |
+| **Muy probable** | — | — | — | — | — |
+| **Posible** | — | — | *(opcional)* | **R2** | — |
+| **Poco probable** | — | — | **R1** | **R3** | — |
+| **Raro** | — | — | — | — | *(R3 si el impacto legal/reputacional se considera catastrófico)* |
+
+- **R1** — Típicamente: **Poco probable** × **Moderado** (corte eléctrico breve, servicio inaccesible pocos minutos).  
+- **R2** — Típicamente: **Posible** × **Crítico** (caída prolongada o pérdida de datos de negocio).  
+- **R3** — Típicamente: **Poco probable / Raro** × **Crítico o Catastrófico** (según regulación o política de la organización).  
+
+*Si la fila "Seguro" de la plantilla es un error de nombre, unificar criterio con el documento base del curso.*
+
+---
+
+## Matriz RACI (gestión de riesgos)
+
+Códigos: **R** = Responsible, **A** = Accountable, **C** = Consulted, **I** = Informed.
 
 | Actividad de gestión de riesgos | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholder |
-|---|---|---|---|---|
+|---------------------------------|:------------------:|:-----------------:|:--------------:|:-----------:|
 | 1. Identificar riesgos | A | R | C | I |
-| 2. | | | | |
+| 2. Analizar y priorizar riesgos (probabilidad e impacto) | A | C | R | I |
+| 3. Definir y aprobar planes de mitigación | A | C | R | C |
+| 4. Monitorear riesgos y desviaciones | I | A | R | I |
 
-#### Estrategias de Mitigación
+*Adaptar según el rol de “Stakeholder” en vuestro contexto (cliente, dirección de obra, etc.).*
 
-Después de identificar y analizar los riesgos asociados al proyecto, plantee al menos una estrategia para mitigar o contener cada uno de ellos.
+---
 
-Dichas estrategias deben ser:
-- Coherentes con los responsables
-- Pertinentes a la probabilidad
-- Efectivas frente al impacto de sus respectivos riesgos
+## Estrategias de mitigación
 
-| Código Riesgo | Estrategia de Mitigación | Responsable |
-|---|---|---|
-| R1 | | |
-| R2 | | |
+Las estrategias deben ser coherentes con responsables, pertinentes a la probabilidad y efectivas frente al impacto.
+
+| Código | Estrategia de mitigación | Responsable (sugerido) |
+|--------|-------------------------|------------------------|
+| R1 | UPS dimensionada, mantenimiento y pruebas periódicas de batería; apagado ordenado si persisten las alarmas; evaluar redundancia (segundo nodo, nube, grupo electrógeno) y documentar RTO. | Operaciones / despliegue + Tech Lead (requisitos de disponibilidad) |
+| R2 | Copias de seguridad automatizadas de PostgreSQL, pruebas de restauración, monitoreo de espacio y salud de la BD, y plan de acción documentado (runbook) ante incidencia. | Tech Lead (+ DBA u operaciones si existen) |
+| R3 | Secretos fuera del repositorio, rotación de credenciales, HTTPS, permisos mínimos en almacenamiento, límites y validación en carga de archivos, y respaldo de evidencias; revisión de accesos y, si aplica, controles adicionales (p. ej. límite de tasa, lista de allowlist de tipos de archivo). | Tech Lead (implementación) + PO / Stakeholder (aceptación de política) |
+
+
 
 ---
 
