@@ -16,49 +16,55 @@
 
 For the Business Case work, you must update the document in the Wiki with the structure detailed in the "Business Case Scheme". For the Sprint 2 delivery you should only develop the following sections:
 
-### 1.1. Finance
+# 1.1 Finances
 
-#### Pre-Operation Budget
-
-Prepare a global budget for project execution. You can add, remove, modify or break down the table fields as you see fit.
-
-| ITEMS | UNIT | UNIT COST | QUANTITY | SUBTOTAL |
-|---|---|---|---|---|
-| PERSONNEL | | | | |
-| EQUIPMENT | | | | |
-| LICENSES | | | | |
-| DIGITAL ASSETS | | | | |
-| TRANSPORTATION | | | | |
-| INTELLECTUAL PROPERTY REGISTRATION | | | | |
-| ADVERTISING | | | | |
-| **TOTAL** | | | | |
-
-Once the above table is completed, you will have the budget for what it would cost to develop the product or service to bring it to market; this is when operations begin.
-
-#### Operations Budget
-
-Once the budget for developing the product or service is established, we proceed to budget the cost of its distribution, sale and use.
-
-##### Fixed Costs
-
-Costs that remain independent of the number of products or clients. Estimate your approximate monthly value.
-
-| Item | Monthly Value |
-|---|---|
-| | |
-| | |
-
-##### Variable Costs
-
-Costs associated with the quantity of products or clients.
-
-| Item | Value per unit or client |
-|---|---|
-| | |
-| | |
+ObraTrack is an internal tool for PROYECTOS-RMM, a civil and industrial engineering company. It is not a commercial product. The budget reflects the real cost of building the platform to digitize the company's construction site management.
 
 ---
-```markdown
+
+### Pre-Operation Budget
+
+| ITEMS | UNIT | UNIT COST | QUANTITY | SUBTOTAL |
+|-------|------|-----------|----------|----------|
+| **PERSONNEL** | | | | |
+| Full Stack Developer – tech lead | Hour | $20,000 | 320 h | $6,400,000 |
+| Frontend Developer / QA | Hour | $16,000 | 200 h | $3,200,000 |
+| PM / Scrum Master (shared role) | Hour | $16,000 | 80 h | $1,280,000 |
+| **LICENSES & TOOLS** | | | | |
+| Cloudinary Plus – photo evidence storage (~50 GB, 225 credits/month) | Subscription | $426,000/month | 4 months | $1,704,000 |
+| **DIGITAL ASSETS** | | | | |
+| Web domain .com or .co (1 year) | Year | $55,000 | 1 | $55,000 |
+| **TRANSPORT** | | | | |
+| Travel to PROYECTOS-RMM offices in Medellín | Trip | $10,000 | 12 | $120,000 |
+| **CONTINGENCY (5% of personnel cost)** | | | | |
+| Reserve for requirement adjustments and additional meetings | Global | $543,000 | 1 | $543,000 |
+| | | | **TOTAL** | **$13,302,000** |
+
+---
+
+### Operation Budget
+
+Once ObraTrack is in production and being used by the PROYECTOS-RMM team, the company will take on the following costs. As an internal tool, there are no distribution costs or commissions.
+
+#### Fixed Costs
+
+| Item | Monthly cost (COP) |
+|------|--------------------|
+| VPS Hosting – 2 vCPU, 2 GB RAM (HostDime Colombia) | $160,000 |
+| Cloudinary Plus – storage and delivery of construction photo evidence (~50 GB / 225 credits) | $426,000 |
+| Monthly PostgreSQL backup on AWS S3 (~10 GB) | $43,000 |
+| Web domain (monthly from annual cost) | $4,600 |
+| Technical maintenance and support – minimum hours from development team | $150,000 |
+| **TOTAL MONTHLY FIXED COSTS** | **$783,600** |
+
+#### Variable Costs
+
+Costs that grow based on actual usage. For PROYECTOS-RMM the most critical factor is the volume of photo evidence: the more active projects and field supervisors, the more storage consumed.
+
+| Item | Cost per unit |
+|------|--------------|
+| Additional storage on AWS S3 if Cloudinary quota is exceeded (at $0.023 USD/GB/month) | ~$100/GB additional |
+
 ### 1.2. Risks
 
 # Risk Inventory and Management — RMM Project
