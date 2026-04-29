@@ -130,8 +130,6 @@ Las estrategias deben ser coherentes con responsables, pertinentes a la probabil
 | R2 | Copias de seguridad automatizadas de PostgreSQL, pruebas de restauración, monitoreo de espacio y salud de la BD, y plan de acción documentado (runbook) ante incidencia. | Tech Lead (+ DBA u operaciones si existen) |
 | R3 | Secretos fuera del repositorio, rotación de credenciales, HTTPS, permisos mínimos en almacenamiento, límites y validación en carga de archivos, y respaldo de evidencias; revisión de accesos y, si aplica, controles adicionales (p. ej. límite de tasa, lista de allowlist de tipos de archivo). | Tech Lead (implementación) + PO / Stakeholder (aceptación de política) |
 
-
-
 ---
 
 ## 2 Protocolo de Pruebas de Usabilidad
