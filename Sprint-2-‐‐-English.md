@@ -58,19 +58,74 @@ Costs associated with the quantity of products or clients.
 | | |
 
 ---
+```markdown
+### 1.2. Risks
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h3>1.2. Risks</h3><h1>Risk Inventory and Management — RMM Project</h1><p>Construction management web system: React/Vite, Node/Express, PostgreSQL, JWT, photographic evidence (local storage / Cloudinary / AWS S3).</p><hr><h2>Risk Inventory</h2>
-Code | Risk | Description
--- | -- | --
-R1 | Server failure (power) | Power outage or instability that leaves the host without service for a few minutes due to UPS failure or another electrical component.
-R2 | Database unavailability or failure | PostgreSQL stopped, connection error, full disk or corruption, or failed restoration: the API stops serving and affects the integrity/continuity of projects, reports, and evidence metadata.
-R3 | Security compromise or asset loss | Leakage of JWT_SECRET or other credentials (e.g. poorly managed .env), attack on authentication or file uploads; or loss of photo backups (S3, Cloudinary or local storage) due to deletion, quota, or backup copy errors.
+# Risk Inventory and Management — RMM Project
 
-<hr></body></html><!--EndFragment-->
-</body>
-</html>
+Construction management web system: React/Vite, Node/Express, PostgreSQL, JWT, photographic evidence (local storage / Cloudinary / AWS S3).
+
+---
+
+## Risk Inventory
+
+| Code | Risk | Description |
+|------|------|-------------|
+| R1 | Server failure (power) | Power outage or instability that leaves the host without service for a few minutes due to UPS failure or another electrical component. |
+| R2 | Database unavailability or failure | PostgreSQL stopped, connection error, full disk or corruption, or failed restoration: the API stops serving and affects the integrity/continuity of projects, reports, and evidence metadata. |
+| R3 | Security compromise or asset loss | Leakage of `JWT_SECRET` or other credentials (e.g. poorly managed `.env`), attack on authentication or file uploads; or loss of photo backups (S3, Cloudinary or local storage) due to deletion, quota, or backup copy errors. |
+
+*Adjust probability/impact descriptors according to the team’s criteria or the course requirements.*
+
+---
+
+## Probability and Impact Matrix (suggested placement)
+
+Cross the **row (probability)** with the **column (impact)** and place the code in the corresponding cell.
+
+|  | Negligible | Marginal | Moderate | Critical | Catastrophic |
+|--|:----------:|:--------:|:--------:|:--------:|:------------:|
+| **Certain** | — | — | — | — | — |
+| **Very likely** | — | — | — | — | — |
+| **Possible** | — | — | *(optional)* | **R2** | — |
+| **Unlikely** | — | — | **R1** | **R3** | — |
+| **Rare** | — | — | — | — | *(R3 if legal/reputational impact is considered catastrophic)* |
+
+- **R1** — Typically: **Unlikely** × **Moderate** (brief power outage, service inaccessible for a few minutes).  
+- **R2** — Typically: **Possible** × **Critical** (prolonged outage or loss of business data).  
+- **R3** — Typically: **Unlikely / Rare** × **Critical or Catastrophic** (depending on regulation or organizational policy).  
+
+*If the “Certain” row in the template is a naming error, align the criterion with the course base document.*
+
+---
+
+## RACI Matrix (Risk Management)
+
+Codes: **R** = Responsible, **A** = Accountable, **C** = Consulted, **I** = Informed.
+
+| Risk management activity | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholder |
+|--------------------------|:------------------:|:-----------------:|:--------------:|:-----------:|
+| 1. Identify risks | A | R | C | I |
+| 2. Analyze and prioritize risks (probability and impact) | A | C | R | I |
+| 3. Define and approve mitigation plans | A | C | R | C |
+| 4. Monitor risks and deviations | I | A | R | I |
+
+*Adapt according to the “Stakeholder” role in your context (client, construction management, etc.).*
+
+---
+
+## Mitigation Strategies
+
+Strategies must be consistent with responsibilities, relevant to the probability, and effective against the impact.
+
+| Code | Mitigation strategy | Responsible (suggested) |
+|------|---------------------|-------------------------|
+| R1 | Properly sized UPS, periodic battery maintenance and testing; orderly shutdown if alarms persist; evaluate redundancy (second node, cloud, generator set) and document RTO. | Operations / deployment + Tech Lead (availability requirements) |
+| R2 | Automated PostgreSQL backups, restoration testing, monitoring of database space and health, and a documented action plan (runbook) for incidents. | Tech Lead (+ DBA or operations if available) |
+| R3 | Secrets outside the repository, credential rotation, HTTPS, least-privilege permissions in storage, limits and validation on file uploads, and evidence backup; access review and, if applicable, additional controls (e.g. rate limiting, allowlist of file types). | Tech Lead (implementation) + PO / Stakeholder (policy acceptance) |
+
+---
+
 
 ## 2. Usability Testing Protocol
 
