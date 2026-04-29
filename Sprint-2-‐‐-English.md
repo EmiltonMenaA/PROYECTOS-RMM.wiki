@@ -59,54 +59,18 @@ Costs associated with the quantity of products or clients.
 
 ---
 
-### 1.2. Risks
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h3>1.2. Risks</h3><h1>Risk Inventory and Management — RMM Project</h1><p>Construction management web system: React/Vite, Node/Express, PostgreSQL, JWT, photographic evidence (local storage / Cloudinary / AWS S3).</p><hr><h2>Risk Inventory</h2>
+Code | Risk | Description
+-- | -- | --
+R1 | Server failure (power) | Power outage or instability that leaves the host without service for a few minutes due to UPS failure or another electrical component.
+R2 | Database unavailability or failure | PostgreSQL stopped, connection error, full disk or corruption, or failed restoration: the API stops serving and affects the integrity/continuity of projects, reports, and evidence metadata.
+R3 | Security compromise or asset loss | Leakage of JWT_SECRET or other credentials (e.g. poorly managed .env), attack on authentication or file uploads; or loss of photo backups (S3, Cloudinary or local storage) due to deletion, quota, or backup copy errors.
 
-#### Risk Inventory
-
-Identify possible risks associated with the development and operation of the project.
-
-| Code | Risk | Description |
-|---|---|---|
-| R1 | Server Failure | Power interruption for 5 minutes due to UPS failure |
-| R2 | | |
-| R3 | | |
-
-#### Probability and Impact Matrix
-
-Place risks in the following matrix:
-
-|  | **Negligible** | **Marginal** | **Moderate** | **Critical** | **Catastrophic** |
-|---|---|---|---|---|---|
-| **Certain** | Low Risk | Moderate Risk | High Risk | Extreme Risk | Extreme Risk |
-| **Very Probable** | Minimal Risk | Low Risk | Moderate Risk | Moderate Risk | Extreme Risk |
-| **Possible** | Minimal Risk | Low Risk | Moderate Risk | Moderate Risk | High Risk |
-| **Unlikely** | Minimal Risk | Low Risk | Low Risk | Moderate Risk | High Risk |
-| **Rare** | Minimal Risk | Minimal Risk | Low Risk | Moderate Risk | High Risk |
-
-#### RACI Matrix
-
-Use the RACI matrix (R: Responsible, A: Accountable, C: Consulted, I: Informed) to establish the level of involvement of people in the project; including the Product Owner.
-
-| Risk Management Activity | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholder |
-|---|---|---|---|---|
-| 1. Identify risks | A | R | C | I |
-| 2. | | | | |
-
-#### Mitigation Strategies
-
-After identifying and analyzing the risks associated with the project, propose at least one strategy to mitigate or contain each one.
-
-Said strategies must be:
-- Consistent with those responsible
-- Relevant to probability
-- Effective against the impact of their respective risks
-
-| Risk Code | Mitigation Strategy | Responsible |
-|---|---|---|
-| R1 | | |
-| R2 | | |
-
----
+<hr></body></html><!--EndFragment-->
+</body>
+</html>
 
 ## 2. Usability Testing Protocol
 
