@@ -252,23 +252,6 @@ La estrategia propuesta combina **pruebas unitarias, de integración y E2E** par
 | **E2E** | Cypress / Playwright | Selenium (alternativa) |
 | **Performance** | Lighthouse / WebPageTest | Smoke tests integrados |
 
----
-
-
-### Conclusión
-
-La estrategia de pruebas automáticas propuesta garantiza:
-
- **Cobertura de lógica crítica** mediante pruebas unitarias  
- **Validación de contratos API** mediante pruebas de integración  
- **Validación de flujos reales** mediante pruebas E2E  
- **Detección de regresiones** mediante ejecución en CI/CD  
-
-**Estado**:  **ESTRATEGIA DOCUMENTADA Y APROBADA**
-
-
-
-
 
 ---
 
@@ -326,8 +309,7 @@ La estrategia de pruebas automáticas propuesta garantiza:
 ---
 
 ### Conclusión
-
-El equipo ha cumplido exitosamente con la implementación de todas las historias de usuario planeadas para el Sprint 2. Las 5 funcionalidades desarrolladas (dashboard administrativo, notificaciones, edición de proyectos, clasificación y seguimiento de progreso) fueron implementadas correctamente en el MVP V2 y demuestran un avance substancial a nivel de desarrollo.
+Como equipo hemos cumplido exitosamente con la implementación de todas las historias de usuario planeadas para el Sprint 2. Las 5 funcionalidades desarrolladas (dashboard administrativo, notificaciones, edición de proyectos, clasificación y seguimiento de progreso) fueron implementadas correctamente en el MVP V2 y demuestran un avance substancial a nivel de desarrollo.
 
 **Estado**:  **APROBADO**
 
