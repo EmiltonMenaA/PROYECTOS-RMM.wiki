@@ -22,48 +22,54 @@
 
 Para el trabajo del Caso de Negocio, deben actualizar en la Wiki el documento con la estructura que se detalla en el "Esquema del Caso de Negocio". Para la entrega del Sprint 2 solo deben desarrollar las siguientes secciones:
 
-### 1.1. Finanzas
+# 1.1 Finanzas
 
-#### Presupuesto Pre-Operación
-
-Elabore un presupuesto global para la ejecución del proyecto. Pueden agregar, eliminar, modificar o desglosar los campos de la tabla a su conveniencia.
-
-| RUBROS | UNIDAD | COSTO UNITARIO | CANTIDAD | SUBTOTAL |
-|---|---|---|---|---|
-| PERSONAL | | | | |
-| EQUIPOS | | | | |
-| LICENCIAS | | | | |
-| ACTIVOS DIGITALES | | | | |
-| TRANSPORTE | | | | |
-| REGISTRO DE PROPIEDAD INTELECTUAL | | | | |
-| PUBLICIDAD | | | | |
-| **TOTAL** | | | | |
-
-Una vez completada la anterior tabla, tendrá el presupuesto de lo que costaría desarrollar el producto o servicio para llevarlo al mercado; es allí cuando comienza la operación.
-
-#### Presupuesto de la Operación
-
-Una vez establecido el presupuesto para desarrollar el producto o servicio, procedemos a presupuestar el costo de su distribución, venta y uso.
-
-##### Costos Fijos
-
-Costos que se mantienen independientes del número de productos o clientes. Estime su valor aproximado mensual.
-
-| Rubro | Valor mensual |
-|---|---|
-| | |
-| | |
-
-##### Costos Variables
-
-Son costos asociados a la cantidad de productos o clientes.
-
-| Rubro | Valor por unidad o cliente |
-|---|---|
-| | |
-| | |
+ObraTrack es una herramienta de uso interno para PROYECTOS-RMM, empresa de ingeniería civil e industrial. No es un producto comercial. El presupuesto refleja el costo real de construir la plataforma para digitalizar el control de obra de la empresa.
 
 ---
+
+### Presupuesto Pre-Operación
+
+| RUBROS | UNIDAD | COSTO UNITARIO | CANTIDAD | SUBTOTAL |
+|--------|--------|---------------|----------|----------|
+| **PERSONAL** | | | | |
+| Desarrollador Full Stack – líder técnico | Hora | $20.000 | 320 h | $6.400.000 |
+| Desarrollador Frontend / QA | Hora | $16.000 | 200 h | $3.200.000 |
+| PM / Scrum Master (rol compartido) | Hora | $16.000 | 80 h | $1.280.000 |
+| **LICENCIAS Y HERRAMIENTAS** | | | | |
+| Cloudinary Plus – almacenamiento de evidencias fotográficas (~50 GB, 225 créditos/mes) | Suscripción | $426.000/mes | 4 meses | $1.704.000 |
+| **ACTIVOS DIGITALES** | | | | |
+| Dominio web .com o .co (1 año) | Año | $55.000 | 1 | $55.000 |
+| **TRANSPORTE** | | | | |
+| Desplazamientos a oficinas de PROYECTOS-RMM en Medellín | Viaje | $10.000 | 12 | $120.000 |
+| **IMPREVISTOS (5% del costo de personal)** | | | | |
+| Reserva para ajustes de requerimientos y reuniones adicionales | Global | $543.000 | 1 | $543.000 |
+| | | | **TOTAL** | **$13.302.000** |
+
+---
+
+### Presupuesto de Operación
+
+Una vez ObraTrack esté en producción y siendo usado por el equipo de PROYECTOS-RMM, la empresa asumirá los siguientes costos. Al ser una herramienta interna no hay costos de distribución ni comisiones.
+
+#### Costos Fijos
+
+| Rubro | Valor mensual (COP) |
+|-------|-------------------|
+| Hosting VPS – 2 vCPU, 2 GB RAM (HostDime Colombia) | $160.000 |
+| Cloudinary Plus – almacenamiento y entrega de evidencias fotográficas (~50 GB / 225 créditos) | $426.000 |
+| Backup mensual de PostgreSQL en AWS S3 (~10 GB) | $43.000 |
+| Dominio web (mensualizado desde costo anual) | $4.600 |
+| Mantenimiento y soporte técnico – horas mínimas del equipo de desarrollo | $150.000 |
+| **TOTAL COSTOS FIJOS MENSUALES** | **$783.600** |
+
+#### Costos Variables
+
+Costos que crecen según el uso real. Para PROYECTOS-RMM el factor más crítico es el volumen de evidencias fotográficas: a mayor número de proyectos activos y supervisores en campo, mayor almacenamiento consumido.
+
+| Rubro | Valor por unidad |
+|-------|-----------------|
+| Almacenamiento adicional en AWS S3 si se supera la cuota de Cloudinary (a $0,023 USD/GB/mes) | ~$100/GB adicional |
 
 ### 1.2. Riesgos
 
