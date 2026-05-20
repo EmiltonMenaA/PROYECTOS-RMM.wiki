@@ -129,21 +129,137 @@ Sin importar el medio, el manual debe ser **completo** e incluir **elementos gr�
 
 ---
 
-## Despliegue de la Aplicación
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><pre><code class="language-markdown"># Documentación del Despliegue en AWS - Sistema RMM
 
-La aplicación debe desplegarse en una **nube pública**, ya sea de forma manual o automática. Se debe documentar el proceso de despliegue.
+## Información general
 
->  Adjuntar el link a la aplicación tanto en la Wiki como en el `README`.
+| Campo | Valor |
+|-------|-------|
+| Proyecto | Sistema de Gestión de Proyectos RMM |
+| Repositorio | https://github.com/EmiltonMenaA/PROYECTOS-RMM |
+| URL pública | https://rmm-proyecto.duckdns.org |
+| Proveedor cloud | Amazon Web Services (AWS) |
+| Región | us-east-2 (Ohio) |
+| Fecha de despliegue | 19 de mayo de 2026 |
+| Tipo de instancia | EC2 t2.micro (Free Tier) |
+| Sistema operativo | Ubuntu Server 24.04 LTS |
 
-### Criterios de evaluación
+---
 
-| Criterio | Preguntas orientadoras |
-|---|---|
-| **Despliegue** | ¿La aplicación está desplegada correctamente en una nube pública? |
-| **Despliegue automático** | ¿Es el proceso mantenible y escalable? |
-| **Despliegue manual** | ¿Es el proceso seguro y resiliente a errores? |
-| **Accesibilidad** | ¿La aplicación es accesible desde internet? |
-| **Documentación** | ¿La documentación del proceso de despliegue es completa y clara? |
+## 1. Despliegue (en nube pública)
+
+### Arquitectura
+
+La aplicación está desplegada en AWS sobre una única instancia EC2 que ejecuta toda la pila tecnológica. Esto reduce costos para una demo de portafolio mientras mantiene una arquitectura limpia con separación de responsabilidades a nivel de software.
+
+</code></pre>
+<pre><code>                     Internet
+                        |
+                        v
+        +-----------------------------+
+        |   DNS: rmm-proyecto.        |
+        |        duckdns.org          |
+        +-----------------------------+
+                        |
+                        v
+          +-------------------------+
+          |  EC2 t2.micro (Ubuntu)  |
+          |  IP: 52.15.201.63       |
+          +-------------------------+
+          |                         |
+          |   +----------------+    |
+          |   | Nginx (80/443) |    |
+          |   |  - Sirve dist  |    |
+          |   |  - Proxy /api  |    |
+          |   |  - HTTPS SSL   |    |
+          |   +----------------+    |
+          |          |              |
+          |          v              |
+          |   +----------------+    |
+          |   | Node.js + PM2  |    |
+          |   |  Port 4000     |    |
+          |   +----------------+    |
+          |          |              |
+          |          v              |
+          |   +----------------+    |
+          |   | PostgreSQL 16  |    |
+          |   |  Port 5432     |    |
+          |   +----------------+    |
+          +-------------------------+
+</code></pre>
+<pre><code>
+### Stack desplegado
+
+| Capa | Tecnología | Versión | Función |
+|------|-----------|---------|---------|
+| OS | Ubuntu Server | 24.04 LTS | Sistema operativo base |
+| Runtime | Node.js | 20.20.2 | Ejecución del backend |
+| Base de datos | PostgreSQL | 16.13 | Persistencia de datos |
+| Web server | Nginx | 1.24.0 | Reverse proxy + servidor estático |
+| Process manager | PM2 | 7.0.1 | Mantiene Node.js corriendo |
+| SSL/TLS | Let's Encrypt (Certbot) | 2.9.0 | Certificado HTTPS gratuito |
+| DNS | DuckDNS | - | Subdominio dinámico gratuito |
+
+### Componentes desplegados
+
+- **Frontend** (React 18 + Vite): Compilado a archivos estáticos en `/home/ubuntu/PROYECTOS-RMM/frontend/dist`, servido por Nginx.
+- **Backend** (Node.js + Express): API REST corriendo en `localhost:4000`, gestionada por PM2.
+- **Base de datos** (PostgreSQL): Instancia local en la EC2 con usuario dedicado `rmm_user` y base de datos `rmm_db`.
+- **Almacenamiento de archivos**: Almacenamiento local en `backend/uploads/` accesible vía `/uploads/`.
+
+---
+
+## 2. Despliegue automático (mantenible y escalable)
+
+### Mantenibilidad
+
+**Process management con PM2**
+- El backend se ejecuta bajo PM2, que monitorea el proceso y lo reinicia automáticamente si se cae.
+- Configurado como servicio de systemd (`pm2-ubuntu.service`), por lo que sobrevive reinicios completos del servidor.
+- Logs centralizados accesibles con `pm2 logs rmm-backend`.
+
+**Renovación automática de certificados SSL**
+- Certbot configuró un timer de systemd (`certbot.timer`) que renueva el certificado automáticamente antes de su expiración.
+- El certificado actual expira el 17 de agosto de 2026 y se renueva sin intervención manual.
+
+**Variables de entorno separadas**
+- Configuración sensible (credenciales DB, JWT secret) en archivo `.env` fuera del control de versiones.
+- `NODE_ENV=production` activa optimizaciones del runtime.
+
+**Pipeline de actualización**
+
+Cualquier cambio en producción se aplica con tres comandos:
+
+```bash
+cd ~/PROYECTOS-RMM
+git pull
+cd frontend &amp;&amp; npm run build
+cd ../backend &amp;&amp; pm2 restart rmm-backend
+</code></pre>
+<h3>Escalabilidad</h3>
+<p><strong>Escalado vertical inmediato</strong></p>
+<ul>
+<li>Cambiar de <code>t2.micro</code> a <code>t3.small</code>, <code>t3.medium</code>, etc. desde la consola AWS sin reconfigurar nada.</li>
+<li>El precio escala linealmente y el cambio toma minutos.</li>
+</ul>
+<p><strong>Camino a escalado horizontal</strong>
+Aunque el despliegue actual usa una sola EC2 para optimizar costos, está estructurado para migrar fácilmente:</p>
+
+Componente | Migración futura
+-- | --
+Base de datos | Mover a RDS PostgreSQL gestionado
+Archivos subidos | Cambiar STORAGE_PROVIDER=s3 (el código ya lo soporta)
+Frontend | Subir dist/ a S3 + CloudFront
+Backend | Auto Scaling Group + Application Load Balancer
+DNS | Route 53 con health checks
+
+
+<pre><code></code></pre>
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 ---
 
