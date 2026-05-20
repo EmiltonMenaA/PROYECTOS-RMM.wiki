@@ -1,13 +1,91 @@
 ## Caso de Negocio (versión final)
 
-Para el trabajo del Caso de Negocio, deben actualizar en la Wiki el documento con la estructura que se detalla en el "Esquema del Caso de Negocio". Para la entrega del Sprint 3 deben finalizar **todas** las secciones; en particular:
+# Caso de Negocio – ObraTrack
 
-### Sección 6 – Viabilidad del Proyecto
+Para la entrega del Sprint 3 se deben finalizar **todas** las secciones del Caso de Negocio siguiendo la estructura del "Esquema del Caso de Negocio". A continuación se presenta la versión final.
 
-| Criterio | Preguntas orientadoras |
+---
+
+## Tabla de contenidos
+
+- [Contexto](#contexto)
+- [Presupuesto Pre-Operación](#presupuesto-pre-operación)
+- [Presupuesto de Operación](#presupuesto-de-operación)
+- [Sección 6 – Viabilidad del Proyecto](#sección-6--viabilidad-del-proyecto)
+
+---
+
+## Contexto
+
+ObraTrack es una herramienta de uso **interno** para **PROYECTOS-RMM**, empresa de ingeniería civil e industrial. No es un producto comercial. El presupuesto refleja el costo real de construir la plataforma para digitalizar el control de obra de la empresa.
+
+---
+
+## Presupuesto Pre-Operación
+
+| Rubro | Unidad | Costo unitario | Cantidad | Subtotal |
+|---|---|---|---|---|
+| **PERSONAL** | | | | |
+| Desarrollador Full Stack – líder técnico | Hora | $28.000 | 480 h | $13.440.000 |
+| Desarrollador Frontend / QA | Hora | $22.000 | 360 h | $7.920.000 |
+| PM / Scrum Master (rol compartido) | Hora | $20.000 | 160 h | $3.200.000 |
+| **LICENCIAS Y HERRAMIENTAS** | | | | |
+| Cloudinary Plus – almacenamiento de evidencias fotográficas (~50 GB, 225 créditos/mes) | Suscripción | $450.000/mes | 6 meses | $2.700.000 |
+| Herramientas de gestión y colaboración (Jira, Figma, GitHub Pro) | Suscripción | $180.000/mes | 6 meses | $1.080.000 |
+| **ACTIVOS DIGITALES** | | | | |
+| Dominio web .com o .co (1 año) + certificado SSL | Año | $120.000 | 1 | $120.000 |
+| **TRANSPORTE** | | | | |
+| Desplazamientos a oficinas de PROYECTOS-RMM en Medellín | Viaje | $15.000 | 20 | $300.000 |
+| **IMPREVISTOS (10% del costo de personal)** | | | | |
+| Reserva para ajustes de requerimientos, reuniones adicionales y contingencias | Global | $2.456.000 | 1 | $2.456.000 |
+| | | | **TOTAL** | **$31.216.000** |
+
+---
+
+## Presupuesto de Operación
+
+Una vez ObraTrack esté en producción y siendo usado por el equipo de PROYECTOS-RMM, la empresa asumirá los siguientes costos. Al ser una herramienta interna no hay costos de distribución ni comisiones.
+
+### Costos Fijos Mensuales
+
+| Rubro | Valor mensual (COP) | Justificación |
+|---|---|---|
+| **Cloudinary Plus** – almacenamiento y entrega de evidencias fotográficas (~50 GB / 225 créditos) | $450.000 | Dólar proyectado a $5.000 COP + posibles cargos de overage por transformaciones |
+| **Hosting VPS** – 2 vCPU, 2 GB RAM (HostDime Colombia) | $200.000 | Plan intermedio con soporte técnico incluido; HostDime Colombia desde $39.600/mes |
+| **Mantenimiento y soporte técnico** – horas mínimas del equipo de desarrollo | $250.000 | Cubre al menos 2–3 horas mensuales de un desarrollador |
+| **Backup mensual de PostgreSQL** en AWS S3 (~10 GB) | $80.000 | Incluye cargos de solicitudes PUT/GET, transferencia de datos y gestión mensual |
+| **Dominio web** (mensualizado desde costo anual) | $6.000 | Renovación anual con certificado SSL incluido |
+| **TOTAL COSTOS FIJOS MENSUALES** | **$986.000** | |
+
+### Costos Variables
+
+Costos que crecen según el uso real. Para PROYECTOS-RMM el factor más crítico es el volumen de evidencias fotográficas: a mayor número de proyectos activos y supervisores en campo, mayor almacenamiento consumido.
+
+| Rubro | Valor por unidad |
 |---|---|
-| **Análisis** | ¿El análisis demuestra si el proyecto es viable técnica y operativamente según la información presentada? |
-| **Conclusión** | ¿La conclusión del Caso de Negocio es coherente con el análisis de viabilidad y costo-beneficio del proyecto? |
+| Almacenamiento adicional en AWS S3 si se supera la cuota de Cloudinary (a $0,023 USD/GB/mes) | ~$115/GB adicional |
+
+---
+
+## Sección 6 – Viabilidad del Proyecto
+
+### Análisis
+
+> ¿El análisis demuestra si el proyecto es viable técnica y operativamente según la información presentada?
+
+ObraTrack es técnicamente viable dado que se construye sobre tecnologías maduras y ampliamente soportadas (PostgreSQL, VPS estándar, Cloudinary). El equipo de desarrollo ya cuenta con las competencias necesarias y el stack tecnológico no presenta riesgos de adopción significativos.
+
+Operativamente, el costo mensual de $986.000 COP representa una inversión accesible para una empresa de ingeniería como PROYECTOS-RMM, especialmente considerando que reemplaza procesos manuales en papel o en hojas de cálculo que generan reprocesos y pérdida de información en obra. La curva de adopción se mitiga con el Manual de Usuario y el acompañamiento durante el despliegue.
+
+La inversión pre-operativa de $31.216.000 COP se justifica por el ahorro en tiempo de coordinación, reducción de errores en el registro de actividades y la trazabilidad que la plataforma ofrece a los directores de proyecto.
+
+### Conclusión
+
+> ¿La conclusión del Caso de Negocio es coherente con el análisis de viabilidad y costo-beneficio del proyecto?
+
+ObraTrack representa una solución viable y rentable para PROYECTOS-RMM. El análisis de costos evidencia que la inversión inicial es recuperable en el mediano plazo mediante la eficiencia operativa que genera la digitalización del control de obra. Los costos de operación son predecibles y escalables según el crecimiento de la empresa.
+
+Se concluye que el proyecto es **técnica, operativa y financieramente viable**, y que su implementación genera valor directo para la empresa al centralizar la información de obra, reducir tiempos de reporte y mejorar la toma de decisiones en campo.
 
 ---
 
