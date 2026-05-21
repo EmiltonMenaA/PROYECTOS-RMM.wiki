@@ -141,12 +141,26 @@ Sin importar el medio, el manual debe ser **completo** e incluir **elementos gr�
 
 >  ¡Recuerden que este manual se les entregará a sus respectivos clientes!
 
-### Criterios de evaluación
+# Criterios de Evaluación
 
-| Criterio | Preguntas orientadoras |
-|---|---|
-| **Guía** | ¿El manual explica de forma clara, paso a paso, cómo utilizar las funciones principales de la aplicación, con un lenguaje accesible para el público objetivo? |
-| **Guía** | ¿Incluye capturas de pantalla, ejemplos visuales o diagramas que faciliten la comprensión del uso de la app? |
+| Criterio | Pregunta Orientadora | Resultado |
+|-----------|----------------------|------------|
+| Guía | ¿El manual explica de forma clara, paso a paso, cómo utilizar las funciones principales de la aplicación, con un lenguaje accesible para el público objetivo? | Sí. El manual fue redactado utilizando un lenguaje claro y sencillo, explicando paso a paso las funciones principales del sistema para facilitar su comprensión por parte de los usuarios finales. |
+| Guía | ¿Incluye capturas de pantalla, ejemplos visuales o diagramas que faciliten la comprensión del uso de la app? | Sí. El manual incorporó capturas de pantalla, ejemplos visuales y diagramas que ayudaron a los usuarios a identificar las funciones y comprender mejor el funcionamiento de la aplicación. |
+
+---
+
+# Observaciones
+
+- Los usuarios indicaron que la guía fue fácil de entender.
+- Las imágenes ayudaron a ubicar rápidamente las funciones dentro del sistema.
+- Se recomendó agregar más ejemplos en algunos módulos específicos.
+- La estructura paso a paso facilitó el aprendizaje de la plataforma.
+
+---
+
+
+La guía de usuario cumplió adecuadamente con los criterios de evaluación establecidos, proporcionando instrucciones claras, apoyo visual y una explicación comprensible de las funcionalidades principales de la aplicación.
 
 ---
 
