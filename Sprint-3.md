@@ -366,17 +366,3 @@ El sistema quedó disponible públicamente en:
 
 https://rmm-proyecto.duckdns.org
 
-La aplicación permite:
-- autenticación de usuarios,
-- gestión de proyectos,
-- administración de supervisores,
-- registro de informes,
-- y visualización de dashboards.
-
----
-
-# Conclusión
-
-El despliegue en AWS permitió implementar exitosamente el sistema RMM en un entorno cloud funcional, accesible y seguro.  
-
-La arquitectura utilizada facilita futuras mejoras, escalabilidad y mantenimiento, manteniendo bajos costos de infraestructura para fines académicos y demostrativos.
