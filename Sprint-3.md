@@ -132,12 +132,7 @@ Se concluye que el proyecto es **técnica, operativa y financieramente viable**,
 
 ## Manual de Usuario
 
-Documentar la aplicación y su uso para los respectivos tipos de usuarios finales. El manual puede ser:
-- Un documento escrito
-- Un video
-- Incorporado directamente en la interfaz gráfica de la aplicación
-
-Sin importar el medio, el manual debe ser **completo** e incluir **elementos gráficos** que ayuden a guiar al usuario.
+El manual de usuario esta en este enlace https://drive.google.com/file/d/1w1HT-oOBi9hhKg4F0TATgUngIaO46Bsz/view?usp=sharing 
 
 >  ¡Recuerden que este manual se les entregará a sus respectivos clientes!
 
