@@ -164,14 +164,12 @@ La guía de usuario cumplió adecuadamente con los criterios de evaluación esta
 
 ---
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><pre><code class="language-markdown"># Documentación del Despliegue en AWS - Sistema RMM
+# Documentación del Despliegue en AWS — Sistema RMM
 
-## Información general
+## Información General
 
 | Campo | Valor |
-|-------|-------|
+|---|---|
 | Proyecto | Sistema de Gestión de Proyectos RMM |
 | Repositorio | https://github.com/EmiltonMenaA/PROYECTOS-RMM |
 | URL pública | https://rmm-proyecto.duckdns.org |
@@ -183,14 +181,16 @@ La guía de usuario cumplió adecuadamente con los criterios de evaluación esta
 
 ---
 
-## 1. Despliegue (en nube pública)
+# 1. Despliegue en Nube Pública
 
-### Arquitectura
+## Arquitectura
 
-La aplicación está desplegada en AWS sobre una única instancia EC2 que ejecuta toda la pila tecnológica. Esto reduce costos para una demo de portafolio mientras mantiene una arquitectura limpia con separación de responsabilidades a nivel de software.
+La aplicación está desplegada en AWS sobre una única instancia EC2 que ejecuta toda la pila tecnológica.  
 
-</code></pre>
-<pre><code>                     Internet
+Esta arquitectura reduce costos para una demo de portafolio mientras mantiene una estructura organizada y separación de responsabilidades a nivel de software.
+
+```text
+                     Internet
                         |
                         v
         +-----------------------------+
@@ -223,78 +223,160 @@ La aplicación está desplegada en AWS sobre una única instancia EC2 que ejecut
           |   |  Port 5432     |    |
           |   +----------------+    |
           +-------------------------+
-</code></pre>
-<pre><code>
-### Stack desplegado
-
-| Capa | Tecnología | Versión | Función |
-|------|-----------|---------|---------|
-| OS | Ubuntu Server | 24.04 LTS | Sistema operativo base |
-| Runtime | Node.js | 20.20.2 | Ejecución del backend |
-| Base de datos | PostgreSQL | 16.13 | Persistencia de datos |
-| Web server | Nginx | 1.24.0 | Reverse proxy + servidor estático |
-| Process manager | PM2 | 7.0.1 | Mantiene Node.js corriendo |
-| SSL/TLS | Let's Encrypt (Certbot) | 2.9.0 | Certificado HTTPS gratuito |
-| DNS | DuckDNS | - | Subdominio dinámico gratuito |
-
-### Componentes desplegados
-
-- **Frontend** (React 18 + Vite): Compilado a archivos estáticos en `/home/ubuntu/PROYECTOS-RMM/frontend/dist`, servido por Nginx.
-- **Backend** (Node.js + Express): API REST corriendo en `localhost:4000`, gestionada por PM2.
-- **Base de datos** (PostgreSQL): Instancia local en la EC2 con usuario dedicado `rmm_user` y base de datos `rmm_db`.
-- **Almacenamiento de archivos**: Almacenamiento local en `backend/uploads/` accesible vía `/uploads/`.
+```
 
 ---
 
-## 2. Despliegue automático (mantenible y escalable)
+## Stack Desplegado
 
-### Mantenibilidad
+| Capa | Tecnología | Versión | Función |
+|---|---|---|---|
+| OS | Ubuntu Server | 24.04 LTS | Sistema operativo base |
+| Runtime | Node.js | 20.20.2 | Ejecución del backend |
+| Base de datos | PostgreSQL | 16.13 | Persistencia de datos |
+| Web Server | Nginx | 1.24.0 | Reverse proxy y servidor estático |
+| Process Manager | PM2 | 7.0.1 | Mantiene Node.js en ejecución |
+| SSL/TLS | Let's Encrypt (Certbot) | 2.9.0 | Certificados HTTPS |
+| DNS | DuckDNS | — | Subdominio dinámico gratuito |
 
-**Process management con PM2**
-- El backend se ejecuta bajo PM2, que monitorea el proceso y lo reinicia automáticamente si se cae.
-- Configurado como servicio de systemd (`pm2-ubuntu.service`), por lo que sobrevive reinicios completos del servidor.
-- Logs centralizados accesibles con `pm2 logs rmm-backend`.
+---
 
-**Renovación automática de certificados SSL**
-- Certbot configuró un timer de systemd (`certbot.timer`) que renueva el certificado automáticamente antes de su expiración.
-- El certificado actual expira el 17 de agosto de 2026 y se renueva sin intervención manual.
+## Componentes Desplegados
 
-**Variables de entorno separadas**
-- Configuración sensible (credenciales DB, JWT secret) en archivo `.env` fuera del control de versiones.
-- `NODE_ENV=production` activa optimizaciones del runtime.
+### Frontend
+- Desarrollado con React 18 + Vite.
+- Compilado en archivos estáticos dentro de:
+  `/home/ubuntu/PROYECTOS-RMM/frontend/dist`
+- Servido mediante Nginx.
 
-**Pipeline de actualización**
+### Backend
+- API REST desarrollada con Node.js + Express.
+- Ejecutándose en:
+  `localhost:4000`
+- Administrada mediante PM2.
 
-Cualquier cambio en producción se aplica con tres comandos:
+### Base de Datos
+- PostgreSQL 16 ejecutándose localmente en la instancia EC2.
+- Base de datos principal:
+  `rmm_db`
+- Usuario dedicado:
+  `rmm_user`
+
+### Almacenamiento de Archivos
+- Archivos almacenados localmente en:
+  `backend/uploads/`
+- Accesibles mediante la ruta:
+  `/uploads/`
+
+---
+
+# 2. Despliegue Automático, Mantenible y Escalable
+
+## Mantenibilidad
+
+### Gestión de procesos con PM2
+- El backend se ejecuta bajo PM2.
+- PM2 monitorea el proceso y lo reinicia automáticamente en caso de fallos.
+- Configurado como servicio de systemd:
+  `pm2-ubuntu.service`
+- Los logs pueden visualizarse mediante:
+
+```bash
+pm2 logs rmm-backend
+```
+
+---
+
+### Renovación automática de certificados SSL
+- Certbot configuró automáticamente:
+  `certbot.timer`
+- Esto permite renovar certificados HTTPS antes de su expiración sin intervención manual.
+
+---
+
+### Variables de entorno
+- Las credenciales sensibles se almacenaron en archivos `.env`.
+- Se separó la configuración del código fuente.
+- Se utilizó:
+  `NODE_ENV=production`
+  para activar optimizaciones de producción.
+
+---
+
+## Pipeline de Actualización
+
+Los cambios en producción pueden desplegarse mediante:
 
 ```bash
 cd ~/PROYECTOS-RMM
 git pull
-cd frontend &amp;&amp; npm run build
-cd ../backend &amp;&amp; pm2 restart rmm-backend
-</code></pre>
-<h3>Escalabilidad</h3>
-<p><strong>Escalado vertical inmediato</strong></p>
-<ul>
-<li>Cambiar de <code>t2.micro</code> a <code>t3.small</code>, <code>t3.medium</code>, etc. desde la consola AWS sin reconfigurar nada.</li>
-<li>El precio escala linealmente y el cambio toma minutos.</li>
-</ul>
-<p><strong>Camino a escalado horizontal</strong>
-Aunque el despliegue actual usa una sola EC2 para optimizar costos, está estructurado para migrar fácilmente:</p>
 
-Componente | Migración futura
--- | --
-Base de datos | Mover a RDS PostgreSQL gestionado
-Archivos subidos | Cambiar STORAGE_PROVIDER=s3 (el código ya lo soporta)
-Frontend | Subir dist/ a S3 + CloudFront
-Backend | Auto Scaling Group + Application Load Balancer
-DNS | Route 53 con health checks
+cd frontend
+npm install
+npm run build
 
-
-<pre><code></code></pre>
-</body></html><!--EndFragment-->
-</body>
-</html>
+cd ../backend
+pm2 restart rmm-backend
+```
 
 ---
 
+# 3. Escalabilidad
+
+## Escalado Vertical
+
+La infraestructura permite aumentar recursos fácilmente desde AWS:
+
+- `t2.micro`
+- `t3.small`
+- `t3.medium`
+- entre otras opciones.
+
+Esto puede realizarse sin modificar la arquitectura actual.
+
+---
+
+## Camino hacia Escalado Horizontal
+
+Aunque actualmente se utiliza una sola instancia EC2 para reducir costos, la arquitectura permite futuras migraciones:
+
+| Componente | Migración Futura |
+|---|---|
+| Base de datos | Migrar a Amazon RDS PostgreSQL |
+| Archivos subidos | Migrar almacenamiento a Amazon S3 |
+| Frontend | Desplegar en S3 + CloudFront |
+| Backend | Auto Scaling Group + Load Balancer |
+| DNS | Migrar a Route 53 |
+
+---
+
+# 4. Seguridad Implementada
+
+- HTTPS habilitado mediante SSL/TLS.
+- Configuración de Security Groups en AWS.
+- Restricción de puertos innecesarios.
+- Variables sensibles protegidas.
+- Reverse proxy configurado con Nginx.
+
+---
+
+# 5. Resultado Final
+
+El sistema quedó disponible públicamente en:
+
+https://rmm-proyecto.duckdns.org
+
+La aplicación permite:
+- autenticación de usuarios,
+- gestión de proyectos,
+- administración de supervisores,
+- registro de informes,
+- y visualización de dashboards.
+
+---
+
+# Conclusión
+
+El despliegue en AWS permitió implementar exitosamente el sistema RMM en un entorno cloud funcional, accesible y seguro.  
+
+La arquitectura utilizada facilita futuras mejoras, escalabilidad y mantenimiento, manteniendo bajos costos de infraestructura para fines académicos y demostrativos.
