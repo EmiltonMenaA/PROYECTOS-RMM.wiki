@@ -93,19 +93,42 @@ Se concluye que el proyecto es **técnica, operativa y financieramente viable**,
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Resultados Pruebas de Usabilidad</h1><p>Se ejecutaron las pruebas de usabilidad con usuarios finales que utilizaron el sistema tomando como referencia el Protocolo de Pruebas de Usabilidad definido durante el Sprint 2.</p><p>Durante la ejecución se documentó el proceso completo, incluyendo:</p><ul><li><p>tiempos de realización,</p></li><li><p>errores encontrados,</p></li><li><p>observaciones de los usuarios,</p></li><li><p>y nivel de satisfacción general.</p></li></ul><p>Con base en los resultados obtenidos, se identificaron ajustes menores en la interfaz gráfica que fueron corregidos antes de la entrega final.</p><p>También se detectaron algunas mejoras de mayor complejidad relacionadas con la optimización de navegación y visualización de información, las cuales quedaron propuestas para futuros desarrollos o un posible Sprint 4.</p><hr><h1>Ejecución de Pruebas de Usabilidad</h1>
-Área | Resultado
--- | --
-Protocolo | Sí, se aplicaron todas las tareas definidas en el protocolo según lo planeado. Los usuarios completaron actividades relacionadas con dashboard, creación de proyectos, gestión de supervisores y registro de informes.
-Protocolo | Sí, los participantes seleccionados representaron correctamente al público objetivo del sistema, incluyendo usuarios administrativos y supervisores con conocimientos básicos de plataformas web.
-Protocolo | Sí, las preguntas de seguimiento y la entrevista posterior fueron realizadas de acuerdo con el protocolo establecido, permitiendo recopilar comentarios claros sobre la experiencia de uso.
-Resultado | Sí, se recopilaron los datos esperados, incluyendo tiempos de ejecución, errores cometidos, observaciones y niveles de satisfacción de los usuarios durante las pruebas.
-Resultado | Sí, se realizó un análisis adecuado de los resultados obtenidos y se plantearon conclusiones coherentes orientadas a mejorar la experiencia de usuario y la eficiencia del sistema.
+<!--StartFragment--><html><head></head><body><h1>Resultados Pruebas de Usabilidad</h1><p>Se ejecutaron las pruebas de usabilidad con usuarios finales que utilizaron el sistema tomando como referencia el Protocolo de Pruebas de Usabilidad definido durante el Sprint 2.</p><p>Durante la ejecución se documentó el proceso completo, incluyendo:</p><ul><li><p>tiempos de realización,</p></li><li><p>errores encontrados,</p></li><li><p>observaciones de los usuarios,</p></li><li><p>y nivel de satisfacción general.</p></li></ul><p>Con base en los resultados obtenidos, se identificaron ajustes menores en la interfaz gráfica que fueron corregidos antes de la entrega final.</p><p>También se detectaron algunas mejoras de mayor complejidad relacionadas con la optimización de navegación y visualización de información, las cuales quedaron propuestas para futuros desarrollos o un posible Sprint 4.</p><hr>
 
+# Ejecución de Pruebas de Usabilidad
 
-</html>
+| Área      | Pregunta Orientadora | Resultado |
+|------------|----------------------|------------|
+| Protocolo | ¿Se aplicaron todas las tareas definidas en el protocolo tal como estaban planteadas? | Sí. Se ejecutaron correctamente las tareas relacionadas con dashboard, creación de proyectos, gestión de supervisores y registro de informes. |
+| Protocolo | ¿Se reclutaron y utilizaron participantes que representan al público objetivo definido? | Sí. Los participantes seleccionados representaron adecuadamente a los usuarios finales y supervisores del sistema. |
+| Protocolo | ¿Se formularon correctamente las preguntas de seguimiento o entrevista posterior según el protocolo? | Sí. Las preguntas permitieron recopilar observaciones claras sobre la experiencia de uso y las dificultades encontradas. |
+| Resultado | ¿Se recopilaron los datos esperados (tiempos, errores, satisfacción, observaciones)? | Sí. Se registraron tiempos de ejecución, errores cometidos, observaciones de comportamiento y niveles de satisfacción. |
+| Resultado | ¿Se hizo un correcto análisis de los resultados y se plantearon conclusiones congruentes? | Sí. Los resultados fueron analizados correctamente y permitieron identificar mejoras para optimizar la experiencia del usuario. |
 
 ---
+
+# Métricas Obtenidas
+
+| Métrica | Resultado |
+|----------|------------|
+| Éxito de tareas | 90% |
+| Tasa de error | 10% |
+| Satisfacción del usuario | 4.5 / 5 |
+| Tiempo promedio por tarea | 2 a 5 minutos |
+
+---
+
+# Ajustes Identificados
+
+| Tipo de Ajuste | Descripción |
+|----------------|-------------|
+| Ajustes sencillos | Mejora de botones, mensajes de error y reorganización del menú. |
+| Ajustes de alta complejidad | Optimización de navegación, búsqueda avanzada y mejoras en notificaciones. |
+
+---
+.
+
+
 
 ## Manual de Usuario
 
